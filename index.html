@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yamaç · Anaokulu & Psikolojik Danışmanlık</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=32">
+</head>
+<body class="is-home">
+
+  <!-- Güneş: viewport'a sabit (mobil SVG / masaüstü CSS) -->
+  <div class="home-sun" aria-hidden="false">
+    <img class="home-sun-img" src="images/yamac-gunes.svg" alt="Yamaç — Büyümenin iki yolu" width="898" height="682">
+    <div class="sun sun-css">
+        <div class="top-line"></div>
+        <div class="center">
+          <div class="ray ray-left" style="--ray-rot:-78deg; --ray-delay:0s;"><span class="ray-beam"></span></div>
+          <div class="ray ray-left" style="--ray-rot:-65deg; --ray-delay:.07s;"><span class="ray-beam"></span></div>
+          <div class="ray ray-left" style="--ray-rot:-52deg; --ray-delay:.14s;"><span class="ray-beam"></span></div>
+          <div class="ray ray-left" style="--ray-rot:-39deg; --ray-delay:.21s;"><span class="ray-beam"></span></div>
+          <div class="ray ray-left" style="--ray-rot:-26deg; --ray-delay:.28s;"><span class="ray-beam"></span></div>
+          <div class="ray ray-left" style="--ray-rot:-13deg; --ray-delay:.35s;"><span class="ray-beam"></span></div>
+          <div class="ray ray-long" style="--ray-rot:0deg;"><span class="ray-beam ray-beam-long"></span></div>
+          <div class="ray ray-right" style="--ray-rot:13deg; --ray-delay:0s;"><span class="ray-beam"></span></div>
+          <div class="ray ray-right" style="--ray-rot:26deg; --ray-delay:.07s;"><span class="ray-beam"></span></div>
+          <div class="ray ray-right" style="--ray-rot:39deg; --ray-delay:.14s;"><span class="ray-beam"></span></div>
+          <div class="ray ray-right" style="--ray-rot:52deg; --ray-delay:.21s;"><span class="ray-beam"></span></div>
+          <div class="ray ray-right" style="--ray-rot:65deg; --ray-delay:.28s;"><span class="ray-beam"></span></div>
+          <div class="ray ray-right" style="--ray-rot:78deg; --ray-delay:.35s;"><span class="ray-beam"></span></div>
+        </div>
+        <p class="title" data-field="home.badge.brand">Yamaç</p>
+        <svg class="subtitle-svg" viewBox="0 0 920 620" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+          <defs>
+            <!-- Sarı diskin iç alt kıvrımı (kırmızı işaret bölgesi) -->
+            <path id="arcPath" d="M 305,125 C 360,168 415,188 460,188 C 505,188 560,168 615,125" fill="none"/>
+          </defs>
+          <text>
+            <textPath href="#arcPath" xlink:href="#arcPath" startOffset="50%" text-anchor="middle" data-field="home.badge.sub">BÜYÜMENİN İKİ YOLU</textPath>
+          </text>
+        </svg>
+      </div>
+  </div>
+
+  <!-- ============ ANA SAYFA ============ -->
+  <section class="screen is-active" id="home">
+    <div class="home-divider" aria-hidden="true"></div>
+
+    <div class="home-split">
+      <button class="home-panel panel-kids" data-go="kids" aria-label="Anaokulunu keşfet">
+        <span class="panel-logo-wrap">
+          <img class="panel-logo" data-field="home.kids.logo" src="images/logo-kids-placeholder.svg" alt="Anaokulu logosu" width="200" height="200">
+        </span>
+        <span class="panel-body">
+          <span class="panel-kicker" data-field="home.kids.kicker"></span>
+          <span class="panel-title" data-field="home.kids.title" data-html="true"></span>
+          <span class="panel-text" data-field="home.kids.text"></span>
+          <span class="panel-cta" data-field="home.kids.cta"></span>
+        </span>
+      </button>
+
+      <button class="home-panel panel-counsel" data-go="counsel" aria-label="Danışmanlığı keşfet">
+        <span class="panel-logo-wrap">
+          <img class="panel-logo" data-field="home.counsel.logo" src="images/logo-counsel-placeholder.svg" alt="Danışmanlık logosu" width="200" height="200">
+        </span>
+        <span class="panel-body">
+          <span class="panel-kicker" data-field="home.counsel.kicker"></span>
+          <span class="panel-title" data-field="home.counsel.title" data-html="true"></span>
+          <span class="panel-text" data-field="home.counsel.text"></span>
+          <span class="panel-cta" data-field="home.counsel.cta"></span>
+        </span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ ANAOKULU ============ -->
+  <section class="screen subpage kids" id="kids">
+    <header class="site-header">
+      <a class="logo" data-go="home" href="#"><span class="brand">Yamaç</span><span class="logo-sub">Anaokulu</span></a>
+      <nav class="main-nav">
+        <a href="#program">Program</a>
+        <a href="#ekip">Ekip</a>
+        <a href="#yorumlar">Yorumlar</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <div class="header-actions">
+        <a class="back-link" data-go="home" href="#">← Ana sayfa</a>
+        <a class="btn-light" href="#iletisim">Tanışma randevusu</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <span class="deco deco-blob"></span>
+      <span class="deco deco-ring"></span>
+      <div class="hero-grid">
+        <div>
+          <div class="kicker" data-field="kids.hero.kicker"></div>
+          <h1 data-field="kids.hero.title"></h1>
+          <p data-field="kids.hero.text"></p>
+          <div class="hero-btns">
+            <a class="btn-light" href="#iletisim">Tanışma randevusu al</a>
+            <a class="btn-ghost" href="#program">Programı gör</a>
+          </div>
+        </div>
+        <div class="hero-img-wrap" data-hero-img="kids">
+          <div class="placeholder hero-img hero-img-placeholder"><span>görsel · sınıf &amp; çocuklar</span></div>
+        </div>
+      </div>
+      <div class="hero-stats" data-render-stats="kids.hero.stats"></div>
+    </section>
+
+    <section class="section" id="program">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="kicker" data-field="kids.program.kicker"></div>
+          <h2 data-field="kids.program.title"></h2>
+        </div>
+        <div class="grid-2" data-render="kids.program.items" data-render-type="program"></div>
+      </div>
+    </section>
+
+    <section class="section tinted" id="ekip">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="kicker" data-field="kids.team.kicker"></div>
+          <h2 data-field="kids.team.title"></h2>
+        </div>
+        <div class="grid-3" data-render="kids.team.items" data-render-type="team"></div>
+      </div>
+    </section>
+
+    <section class="section" id="yorumlar">
+      <div class="wrap">
+        <div class="kicker" data-field="kids.reviews.kicker"></div>
+        <div class="grid-2 reviews" data-render="kids.reviews.items" data-render-type="reviews"></div>
+      </div>
+    </section>
+
+    <section class="section tinted" id="iletisim">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="kicker" data-field="kids.contact.kicker"></div>
+          <h2 data-field="kids.contact.title"></h2>
+          <p class="contact-lead" data-field="kids.contact.lead"></p>
+          <ul class="contact-info" data-contact-list="kids"></ul>
+        </div>
+        <div class="form-card" data-form-card>
+          <form class="contact-form" data-form="kids">
+            <div class="field-row">
+              <label>Adınız<input type="text" required placeholder="Ad Soyad"></label>
+              <label>Telefon<input type="tel" required placeholder="05__ ___ __ __"></label>
+            </div>
+            <label>Çocuğunuzun yaşı
+              <select><option>2 yaş</option><option>3 yaş</option><option>4 yaş</option><option>5 yaş</option><option>6 yaş</option></select>
+            </label>
+            <label>Mesajınız<textarea rows="3" placeholder="Aklınızdaki soruları yazabilirsiniz"></textarea></label>
+            <button type="submit" class="btn-solid">Tanışma randevusu al</button>
+          </form>
+          <div class="form-success">
+            <span class="check">✓</span>
+            <h3>Teşekkürler!</h3>
+            <p>Randevu talebiniz bize ulaştı. En kısa sürede iletişime geçeceğiz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <div><span class="brand brand-light">Yamaç</span><div class="footer-sub">Anaokulu &amp; Psikolojik Danışmanlık</div></div>
+        <div class="footer-links"><a data-go="home" href="#">Ana sayfa</a><a data-go="counsel" href="#">Danışmanlık</a></div>
+        <div class="footer-copy">© 2026 Yamaç</div>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ============ DANIŞMANLIK ============ -->
+  <section class="screen subpage counsel" id="counsel">
+    <header class="site-header">
+      <a class="logo" data-go="home" href="#"><span class="brand">Yamaç</span><span class="logo-sub">Danışmanlık</span></a>
+      <nav class="main-nav">
+        <a href="#hizmet">Hizmetler</a>
+        <a href="#uzman">Uzmanlar</a>
+        <a href="#deneyim">Deneyimler</a>
+        <a href="#randevu">İletişim</a>
+      </nav>
+      <div class="header-actions">
+        <a class="back-link" data-go="home" href="#">← Ana sayfa</a>
+        <a class="btn-light" href="#randevu">Görüşme talep et</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <span class="deco deco-blob"></span>
+      <span class="deco deco-ring"></span>
+      <div class="hero-grid">
+        <div>
+          <div class="kicker" data-field="counsel.hero.kicker"></div>
+          <h1 data-field="counsel.hero.title"></h1>
+          <p data-field="counsel.hero.text"></p>
+          <div class="hero-btns">
+            <a class="btn-light" href="#randevu">Görüşme talep et</a>
+            <a class="btn-ghost" href="#hizmet">Hizmetleri gör</a>
+          </div>
+        </div>
+        <div class="hero-img-wrap" data-hero-img="counsel">
+          <div class="placeholder hero-img hero-img-placeholder"><span>görsel · görüşme odası</span></div>
+        </div>
+      </div>
+      <div class="hero-stats" data-render-stats="counsel.hero.stats"></div>
+    </section>
+
+    <section class="section" id="hizmet">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="kicker" data-field="counsel.program.kicker"></div>
+          <h2 data-field="counsel.program.title"></h2>
+        </div>
+        <div class="grid-2" data-render="counsel.program.items" data-render-type="program"></div>
+      </div>
+    </section>
+
+    <section class="section tinted" id="uzman">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="kicker" data-field="counsel.team.kicker"></div>
+          <h2 data-field="counsel.team.title"></h2>
+        </div>
+        <div class="grid-3" data-render="counsel.team.items" data-render-type="team"></div>
+      </div>
+    </section>
+
+    <section class="section" id="deneyim">
+      <div class="wrap">
+        <div class="kicker" data-field="counsel.reviews.kicker"></div>
+        <div class="grid-2 reviews" data-render="counsel.reviews.items" data-render-type="reviews"></div>
+      </div>
+    </section>
+
+    <section class="section tinted" id="randevu">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="kicker" data-field="counsel.contact.kicker"></div>
+          <h2 data-field="counsel.contact.title"></h2>
+          <p class="contact-lead" data-field="counsel.contact.lead"></p>
+          <ul class="contact-info" data-contact-list="counsel"></ul>
+        </div>
+        <div class="form-card" data-form-card>
+          <form class="contact-form" data-form="counsel">
+            <div class="field-row">
+              <label>Adınız<input type="text" required placeholder="Ad Soyad"></label>
+              <label>Telefon<input type="tel" required placeholder="05__ ___ __ __"></label>
+            </div>
+            <label>Görüşme türü
+              <select><option>Bireysel terapi</option><option>Çocuk &amp; ergen</option><option>Aile &amp; çift</option><option>Online görüşme</option></select>
+            </label>
+            <label>Mesajınız (opsiyonel)<textarea rows="3" placeholder="Paylaşmak istediğiniz bir şey varsa yazabilirsiniz"></textarea></label>
+            <button type="submit" class="btn-solid">Görüşme talep et</button>
+          </form>
+          <div class="form-success">
+            <span class="check">✓</span>
+            <h3>Talebiniz alındı</h3>
+            <p>En kısa sürede, gizlilik içinde sizinle iletişime geçeceğiz. Kendinize iyi bakın.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer counsel-footer">
+      <div class="wrap footer-row">
+        <div><span class="brand brand-light">Yamaç</span><div class="footer-sub">Anaokulu &amp; Psikolojik Danışmanlık</div></div>
+        <div class="footer-links"><a data-go="home" href="#">Ana sayfa</a><a data-go="kids" href="#">Anaokulu</a></div>
+        <div class="footer-copy">© 2026 Yamaç</div>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ============ YAZI DETAY ============ -->
+  <section class="screen subpage article kids" id="article">
+    <header class="site-header">
+      <a class="logo" href="#" data-article-back><span class="brand">Yamaç</span><span class="logo-sub" data-article-section-label>Yazı</span></a>
+      <div class="header-actions">
+        <a class="back-link" href="#" data-article-back>← Geri dön</a>
+      </div>
+    </header>
+
+    <article class="article-page">
+      <div class="wrap article-wrap">
+        <div class="kicker" data-article-kicker></div>
+        <h1 data-article-title></h1>
+        <p class="article-lead" data-article-lead></p>
+        <div class="article-cover" data-article-cover hidden></div>
+        <div class="article-body" data-article-body></div>
+      </div>
+    </article>
+  </section>
+
+  <script src="js/render.js?v=25"></script>
+  <script src="js/app.js?v=28"></script>
+</body>
+</html>

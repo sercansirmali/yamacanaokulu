@@ -1,0 +1,233 @@
+{
+    "home": {
+        "badge": {
+            "brand": "Yamaç",
+            "sub": "BÜYÜMENİN İKİ YOLU"
+        },
+        "kids": {
+            "kicker": "2-6 YAŞ · OYUNLA ÖĞREN",
+            "title": "Anaokulu &<br>Erken Eğitim",
+            "text": "Doğayla iç içe, meraklı ve mutlu bir başlangıç.",
+            "cta": "Yamaç Anaokulu →",
+            "logo": "images\/logo-kids-placeholder.svg"
+        },
+        "counsel": {
+            "kicker": "HER YAŞ · GİZLİ & GÜVENLİ",
+            "title": "Psikolojik Araştırmalar &amp;<br>Danışmanlık",
+            "text": "Çocuk, ergen ve yetişkinler için yargısız bir alan.",
+            "cta": "Yamaç Institute →",
+            "logo": "images\/logo-counsel-placeholder.svg"
+        }
+    },
+    "kids": {
+        "hero": {
+            "kicker": "Anaokulu · 2–6 Yaş",
+            "title": "Oyunla büyüyen meraklı çocuklar",
+            "text": "Her çocuğun kendi temposunda, güvende ve sevgiyle keşfedebileceği sıcak bir öğrenme alanı.",
+            "imageAlt": "Sınıf ve çocuklar",
+            "stats": [
+                {
+                    "value": "1:6",
+                    "label": "öğretmen–çocuk oranı"
+                },
+                {
+                    "value": "12+",
+                    "label": "yıllık deneyim"
+                },
+                {
+                    "value": "800m²",
+                    "label": "bahçe & oyun alanı"
+                }
+            ],
+            "images": [
+                "uploads\/kids-hero-1514b247.jpg",
+                "uploads\/kids-hero-0af38aef.jpg",
+                "uploads\/kids-hero-e9193870.jpg",
+                "uploads\/kids-hero-cc08997a.jpg",
+                "uploads\/kids-hero-75b89071.jpg",
+                "uploads\/kids-hero-d162c78c.jpg"
+            ]
+        },
+        "program": {
+            "kicker": "Program",
+            "title": "Gün boyu öğrenmenin ritmi",
+            "items": [
+                {
+                    "title": "Gelişim Rehberi",
+                    "text": "3-6 yaş gelişim basamakları ve yaşa uygun kazanımlar.",
+                    "slug": "gelisim-rehberi",
+                    "body": "Bir çocuğun gelişimini değerlendirirken yalnızca boyunun uzaması ya da yeni beceriler kazanması yeterli değildir. İlk altı yaş, beynin en hızlı geliştiği, öğrenmenin en yoğun olduğu ve kişiliğin temellerinin atıldığı dönemdir. Bu süreçte çocuklar yalnızca yürümeyi ya da konuşmayı öğrenmez; aynı zamanda duygularını tanımayı, çevreleriyle ilişki kurmayı, problem çözmeyi ve bağımsızlaşmayı da deneyimler.\nHer çocuğun gelişim hızı kendine özgüdür. Bu nedenle çocukları birbirleriyle kıyaslamak yerine, kendi gelişim süreci içinde değerlendirmek çok daha sağlıklı bir yaklaşımdır. Bazı çocuklar konuşmaya daha erken başlarken bazıları hareket becerilerinde daha hızlı ilerleyebilir. Bu farklılıklar çoğu zaman gelişimin doğal bir parçasıdır.\n0-1 Yaş\nYaşamın ilk yılı güven duygusunun temellerinin atıldığı dönemdir. Bebek, bakım veren kişiyle kurduğu ilişki sayesinde dünyayı güvenli ya da güvensiz olarak algılamaya başlar. Bu dönemde göz teması kurması, seslere tepki vermesi, dönmesi, emeklemesi, ilk adımlarını atması ve ilk kelimelerini söylemesi beklenen gelişim basamakları arasındadır.\n1-2 Yaş\nBu dönemde çocuklar çevrelerini keşfetmeye başlar. Merak duygusu oldukça yoğundur. Sürekli hareket etmek, çekmeceleri karıştırmak, nesneleri incelemek ve her şeyi kendi başına yapmak istemek gelişimin doğal bir parçasıdır. Dil gelişimi hızlanır ve çocuk iki kelimelik cümleler kurmaya başlayabilir.\n2-3 Yaş\nİki yaş dönemi çoğu aile tarafından \"inat dönemi\" olarak tanımlansa da aslında bu dönem çocuğun bireyselleşmeye başladığı bir süreçtir. \"Ben yapacağım.\" demesi, seçim yapmak istemesi ve sınırları denemesi sağlıklı gelişimin göstergelerindendir. Aynı zamanda hayal gücü gelişmeye başlar ve sembolik oyunlar daha sık görülür.\n3-4 Yaş\nÜç yaşından sonra çocukların sosyal ilişkileri belirgin şekilde gelişir. Akranlarıyla oyun kurmaya başlar, paylaşmayı öğrenir ve duygularını ifade etme becerisi artar. Bu yaşlarda neden-sonuç ilişkisi kurma, soru sorma ve merak etme davranışları oldukça yoğundur.\n4-5 Yaş\nBu dönemde çocukların dil becerileri önemli ölçüde gelişir. Daha uzun cümleler kurabilir, hikâyeler anlatabilir ve olaylar arasında bağlantı kurabilirler. Kurallı oyunlara ilgi duymaya başlar, arkadaş ilişkileri daha anlamlı hâle gelir ve empati becerileri gelişmeye başlar.\n5-6 Yaş\nOkul dönemine hazırlığın başladığı bu süreçte dikkat süresi uzar, problem çözme becerileri gelişir ve çocuk sorumluluk almaya daha açık hâle gelir. İnce motor becerilerinin güçlenmesiyle birlikte kalem kullanma, makasla kesme ve yazmaya hazırlık çalışmaları daha rahat yapılabilir. Aynı zamanda duygularını ifade etme ve sosyal kurallara uyum sağlama konusunda da önemli ilerlemeler görülür.\nEbeveynler Nelere Dikkat Etmeli?\nÇocukların gelişim süreçlerini takip ederken en önemli nokta, onları başka çocuklarla karşılaştırmamak ve gelişimi bütüncül olarak değerlendirmektir. Her çocuk farklı bir hızda ilerleyebilir. Ancak uzun süre devam eden belirgin gelişimsel gecikmeler, iletişim kurmada güçlük, göz teması kurmama, konuşmanın beklenen düzeyde gelişmemesi ya da sosyal etkileşimden kaçınma gibi durumlarda bir uzmandan destek almak erken müdahale açısından önem taşır.\nÇocukların gelişimini destekleyen en değerli unsur ise güvenli ilişkiler, oyun, hareket, merak etmelerine fırsat tanıyan ortamlar ve sevgi dolu bir aile atmosferidir. Çünkü gelişim yalnızca belirli becerileri kazanmak değil, çocuğun kendini güvende hissederek potansiyelini keşfetme yolculuğudur.\n",
+                    "cover": "uploads\/kids-article-c239f3f0.jpg"
+                },
+                {
+                    "title": "Küçük Eller, Büyük Beceriler",
+                    "text": "İnce motor gelişimini destekleyen oyunlar ve günlük aktiviteler.",
+                    "slug": "kucuk-eller-buyuk-beceriler",
+                    "body": "Bir çocuğun kalemi rahatça tutabilmesi, düğmesini ilikleyebilmesi, makas kullanabilmesi ya da kendi başına yemek yiyebilmesi ilk bakışta basit beceriler gibi görünebilir. Oysa bu davranışların her biri, ince motor becerilerinin gelişimiyle yakından ilişkilidir. İnce motor beceriler; el, parmak ve bilek kaslarının kontrollü ve koordineli bir şekilde kullanılmasını ifade eder. Bu beceriler çocukların günlük yaşamda bağımsızlaşmalarını sağlarken aynı zamanda okul yaşamına hazırlanmalarında da önemli bir rol oynar.\nİnce motor gelişimi yalnızca kasların güçlenmesi anlamına gelmez. Aynı zamanda dikkat, planlama, el-göz koordinasyonu ve sabır gibi birçok beceriyle birlikte gelişir. Çocuk bir boncuğu ipe dizerken yalnızca parmaklarını çalıştırmaz; aynı zamanda odaklanır, hareketlerini planlar ve yaptığı işe dikkatini verir. Bu nedenle ince motor becerilerini destekleyen etkinlikler, çocuğun genel gelişimine de katkı sağlar.\nİnce Motor Becerileri Neden Önemlidir?\nOkul öncesi dönemde gelişen ince motor becerileri, ilkokul yıllarında yazı yazma, resim yapma ve kesme-yapıştırma gibi akademik becerilerin temelini oluşturur. Parmak kasları yeterince gelişmemiş bir çocuk kalemi doğru tutmakta zorlanabilir, çabuk yorulabilir veya yazı yazmayı istemeyebilir. Benzer şekilde günlük yaşamda fermuar çekmek, ayakkabı bağlamak ya da düğme iliklemek gibi öz bakım becerileri de ince motor gelişiminden etkilenir.\nBu nedenle çocukların ince motor becerilerini desteklemek yalnızca okul başarısı için değil, özgüvenlerini artırmak ve günlük yaşamda daha bağımsız olmalarını sağlamak açısından da önemlidir.\nİnce Motor Gelişimini Destekleyen Oyunlar\nİnce motor becerileri en iyi oyun yoluyla gelişir. Çocuklar eğlenirken öğrenir ve tekrar eden deneyimler sayesinde kaslarını daha kontrollü kullanmayı öğrenirler.\nOyun hamuru ile oynamak ince motor gelişimini destekleyen en etkili etkinliklerden biridir. Hamuru sıkmak, koparmak, yuvarlamak, şekil vermek ve küçük parçaları birleştirmek el kaslarını güçlendirirken yaratıcılığı da destekler.\nBoncuk dizme çalışmaları el-göz koordinasyonunu geliştiren klasik ama oldukça etkili etkinliklerdir. Büyük boncuklarla başlanıp zamanla daha küçük boncuklara geçilebilir. Bu süreç çocuğun dikkatini sürdürme becerisine de katkı sağlar.\nMandal takma oyunları, parmak kaslarını güçlendirmek için eğlenceli bir seçenektir. Çocuklar renkli mandalları kartonlara, kutulara ya da hazırlanan oyun materyallerine takarken başparmak ve işaret parmağını kontrollü kullanmayı öğrenir.\nKesme ve yapıştırma etkinlikleri hem makas kullanımını hem de iki elin koordineli çalışmasını destekler. İlk zamanlarda düz çizgiler kesmek yeterliyken zamanla daha karmaşık şekillere geçilebilir.\nYapbozlar, yalnızca bilişsel gelişime değil ince motor becerilerine de katkı sağlar. Parçaları doğru yere yerleştirmeye çalışırken çocuk hem parmaklarını hem de problem çözme becerisini kullanır.\nBloklar ve legolarla yapılan inşa oyunları küçük parçaları bir araya getirmeyi gerektirdiği için parmak kontrolünü geliştirir. Aynı zamanda planlama, hayal gücü ve dikkat becerilerini de destekler.\nGünlük Yaşam da Bir Öğrenme Alanıdır\nİnce motor gelişimini desteklemek için her zaman özel oyuncaklara ihtiyaç yoktur. Günlük yaşamın içinde yer alan pek çok etkinlik de bu becerileri geliştirebilir.\nMutfakta hamur yoğurmak, meyve yıkamak, bezle masa silmek, çamaşır mandalı takmak, düğme iliklemek, fermuar çekmek, kaşıkla bakliyat aktarmak ya da bitkileri sulamak gibi basit işler çocukların hem sorumluluk duygusunu hem de el becerilerini geliştirir. Çocukların yaşlarına uygun görevler üstlenmesine fırsat vermek, onların kendilerine olan güvenlerini de artırır.\nEbeveynler Nelere Dikkat Etmeli?\nBazen çocukların bir işi yavaş yapması ya da zorlanması nedeniyle yetişkinler onun yerine görevi tamamlamayı tercih edebilir. Ancak çocuğun denemesine fırsat tanımak gelişim açısından çok daha değerlidir. Küçük hatalar yapmasına izin vermek, öğrenme sürecinin doğal bir parçasıdır.\nEtkinliklerin çocuğun yaşına uygun olması da önemlidir. Çok zor görevler çocukta başarısızlık hissi oluşturabilirken, çok kolay etkinlikler de ilgisini kaybetmesine neden olabilir. Önemli olan çocuğun hem başarabileceği hem de biraz çaba göstermesini gerektiren etkinlikler sunmaktır.\nİnce motor becerileri, çocukların hem günlük yaşamlarını kolaylaştıran hem de akademik hayata hazırlayan önemli gelişim alanlarından biridir. Bu beceriler özel derslerle değil; oyun oynayarak, günlük yaşama katılarak ve bol bol deneyim kazanarak gelişir. Çocuklara keşfetmeleri, denemeleri ve kendi başlarına yapabilecekleri fırsatlar sunmak, gelişimlerini desteklemenin en doğal yollarından biridir. Unutulmamalıdır ki bir çocuğun kendi düğmesini ilikleyebilmesi ya da ilk kez makası doğru şekilde kullanabilmesi, yalnızca yeni bir beceri kazanması değil, aynı zamanda bağımsızlaşma yolunda attığı önemli bir adımdır.\n",
+                    "cover": "uploads\/kids-article-1dde09df.jpg"
+                },
+                {
+                    "title": "Hareketle Öğreniyoruz",
+                    "text": "Koşma, zıplama, denge ve koordinasyonu geliştiren etkinlikler.",
+                    "slug": "hareketle-ogreniyoruz",
+                    "body": "Bir çocuğun koşabilmesi, merdivenleri rahatça çıkabilmesi, bisiklet sürebilmesi ya da parkta güvenle oynayabilmesi yalnızca fiziksel gücüyle ilgili değildir. Bu becerilerin temelinde kaba motor gelişimi yer alır. Kaba motor beceriler; bacak, kol, sırt ve gövde gibi büyük kas gruplarının koordineli bir şekilde kullanılmasını sağlayan hareketleri kapsar. Yürüme, koşma, zıplama, tırmanma, denge kurma ve top oynama gibi günlük yaşamın pek çok hareketi bu becerilerin gelişimi sayesinde mümkün olur.\nYaşamın ilk yıllarında çocuklar çevrelerini hareket ederek keşfederler. Emeklemek, ayağa kalkmak, yürümek ve koşmak yalnızca fiziksel gelişimin göstergeleri değildir; aynı zamanda çocuğun çevresiyle etkileşim kurmasını, yeni deneyimler kazanmasını ve öğrenmesini sağlayan önemli adımlardır. Bu nedenle hareket etmek, çocukluk döneminin en doğal ihtiyaçlarından biridir.\nKaba Motor Gelişimi Neden Bu Kadar Önemlidir?\nKaba motor gelişimi, yalnızca kasların güçlenmesini sağlamaz. Aynı zamanda çocuğun denge, koordinasyon, beden farkındalığı ve hareket planlama becerilerini de destekler. Hareket etmeyi seven çocuklar bedenlerini daha iyi tanır, yeni beceriler denemekten çekinmez ve çevreleriyle daha aktif bir ilişki kurarlar.\nBunun yanında yapılan araştırmalar, düzenli fiziksel aktivitenin dikkat süresi, öğrenme becerileri ve duygusal düzenleme üzerinde de olumlu etkileri olduğunu göstermektedir. Hareket eden çocukların enerjilerini daha sağlıklı şekilde kullanabildikleri, grup oyunlarına daha kolay katıldıkları ve özgüvenlerinin zamanla güçlendiği görülmektedir.\nÖrneğin parkta tırmanma oyunları oynayan bir çocuk yalnızca kaslarını çalıştırmaz; aynı zamanda risk değerlendirmeyi, denge kurmayı ve problem çözmeyi de öğrenir. Bir topu arkadaşına atıp yakalamaya çalışırken ise hem koordinasyonunu geliştirir hem de sıra bekleme, iş birliği yapma ve kurallara uyma gibi sosyal becerilerini destekler.\nKaba Motor Becerileri Nasıl Gelişir?\nHer çocuğun gelişim hızı farklıdır. Ancak genel olarak kaba motor beceriler doğumdan itibaren belirli bir sıra izleyerek gelişir. Önce başını kontrol etmeyi öğrenen bebek, zamanla dönmeye, oturmaya, emeklemeye, ayağa kalkmaya ve yürümeye başlar. İlerleyen yıllarda koşma, zıplama, tek ayak üzerinde durma, bisiklet sürme ve top oyunları gibi daha karmaşık hareketler gelişir.\nBu süreçte çocukların bol bol hareket edebilecekleri güvenli alanlara ihtiyaçları vardır. Sürekli oturmalarını beklemek ya da hareket etmelerini engellemek, doğal gelişim süreçlerini sınırlandırabilir.\nKaba Motor Gelişimini Destekleyen Etkinlikler\nKaba motor becerileri geliştirmek için özel ekipmanlara ihtiyaç yoktur. Çocukların hareket etmelerine fırsat veren günlük etkinlikler bile bu gelişimi destekleyebilir.\nParkta koşmak, salıncağa binmek, kaydıraktan kaymak ve tırmanma alanlarını kullanmak çocukların büyük kas gruplarını aktif şekilde kullanmalarını sağlar.\nTop oyunları da oldukça faydalıdır. Top atma, yakalama, yuvarlama ya da hedefe gönderme çalışmaları hem koordinasyonu hem de denge becerilerini geliştirir.\nMüzik eşliğinde dans etmek, ritme uygun hareket etmek ve basit dans oyunları oynamak çocuğun beden farkındalığını artırırken hareket etmeyi eğlenceli hâle getirir.\nEv içinde hazırlanabilecek küçük engel parkurları da çocukların denge, koordinasyon ve planlama becerilerini destekler. Yastıkların üzerinden atlamak, bantlarla oluşturulan çizgiler üzerinde yürümek veya belirlenen noktalara sıçramak hem eğlenceli hem de geliştirici etkinliklerdir.\nBunun yanı sıra ip atlamak, seksek oynamak, bisiklet veya denge bisikleti kullanmak, doğa yürüyüşleri yapmak ve açık havada serbest oyun oynamak da kaba motor gelişimine önemli katkılar sağlar.\nGünümüzde Hareket Etmenin Önündeki Engeller\nTeknolojinin hayatımıza daha fazla girmesiyle birlikte çocukların hareket ederek geçirdiği zamanın azaldığı görülmektedir. Uzun süre ekran karşısında vakit geçirmek, fiziksel aktivitenin azalmasına ve büyük kas gruplarının yeterince kullanılmamasına neden olabilir.\nElbette ekran kullanımı tamamen yasaklanmak zorunda değildir. Ancak gün içerisinde açık havada oyun oynamaya, koşmaya, zıplamaya ve serbest hareket etmeye yeterince zaman ayrılması çocukların sağlıklı gelişimi açısından oldukça önemlidir.\nUnutmamak gerekir ki çocuklar hareket ederek öğrenir. Bir ağaca tırmanırken, topun peşinden koşarken ya da yağmurdan sonra oluşan su birikintisine zıplarken yalnızca eğlenmezler; bedenlerini tanır, sınırlarını keşfeder ve yeni beceriler kazanırlar.\nEbeveynler Nelere Dikkat Etmeli?\nBazı ebeveynler çocuklarının düşmesinden ya da zarar görmesinden endişe ettikleri için onları sürekli koruma eğiliminde olabilir. Elbette güvenlik önemlidir; ancak yaşına uygun ve kontrollü riskler çocuğun gelişiminin doğal bir parçasıdır. Her düşme ihtimalini ortadan kaldırmaya çalışmak, çocuğun hareket etmeye karşı çekingen davranmasına neden olabilir.\nÇocukların farklı hareketleri denemelerine fırsat vermek, yaptıkları çabayı takdir etmek ve başarıdan çok sürece odaklanmak gelişimleri açısından daha destekleyici olacaktır. Önemli olan en hızlı koşmaları ya da en yükseğe tırmanmaları değil, hareket etmekten keyif almaları ve bedenlerine güven duymayı öğrenmeleridir.\nKaba motor gelişimi, çocukların yalnızca fiziksel olarak güçlenmesini sağlayan bir gelişim alanı değildir. Hareket eden çocuklar çevrelerini keşfeder, özgüven kazanır, sosyal ilişkilerini geliştirir ve öğrenmeye daha aktif şekilde katılır. Bu nedenle çocuklara güvenli, hareket edebilecekleri ve oyun oynayabilecekleri ortamlar sunmak, onların sağlıklı gelişimini desteklemenin en etkili yollarından biridir.\nÇocukluk, hareket etme dönemidir. Koşmak, zıplamak, tırmanmak ve keşfetmek; çocukların dünyayı anlamalarının en doğal yollarından biridir. Onlara bu fırsatları sunmak, yalnızca bugünlerini değil, gelecekteki fiziksel ve duygusal iyi oluşlarını da destekleyen önemli bir adımdır.\n",
+                    "cover": "uploads\/kids-article-788b91c3.jpg"
+                },
+                {
+                    "title": "Konuşarak Büyüyoruz",
+                    "text": "Dil gelişimini destekleyen oyunlar, kitaplar ve iletişim önerileri.",
+                    "slug": "konusarak-buyuyoruz",
+                    "body": "Çocuklar doğdukları andan itibaren iletişim kurmaya başlarlar. İlk ağlamaları, göz teması kurmaları, gülümsemeleri ve çıkardıkları sesler, dil gelişiminin ilk adımlarıdır. Dil gelişimi yalnızca konuşmayı öğrenmek anlamına gelmez; aynı zamanda dinleme, anlama, kendini ifade etme, soru sorma, düşüncelerini paylaşma ve başkalarını anlamlandırabilme becerilerini de kapsar. Bu nedenle çocukların dil gelişimi, bilişsel, sosyal ve duygusal gelişimleriyle yakından ilişkilidir.\nHer çocuğun konuşmaya başlama zamanı birbirinden farklı olabilir. Bazı çocuklar kelimeleri daha erken kullanırken, bazıları dili anlamada daha hızlı ilerleyebilir. Bu farklılıklar çoğu zaman gelişimin doğal bir parçasıdır. Ancak çocukların dili zengin bir çevrede deneyimlemeleri, gelişimlerini destekleyen en önemli etkenlerden biridir.\nDil Gelişimi Neden Önemlidir?\nDil, çocukların dünyayı anlamalarını ve kendilerini ifade etmelerini sağlayan en güçlü araçlardan biridir. İsteklerini söyleyebilen, duygularını ifade edebilen ve soru sorabilen çocuklar hem sosyal ilişkilerinde hem de öğrenme süreçlerinde daha aktif rol alırlar.\nDil becerileri gelişen çocuklar akranlarıyla daha kolay iletişim kurabilir, oyunlara katılabilir ve problem yaşadıklarında bunu davranış yerine sözcüklerle ifade edebilirler. Bu durum zaman zaman görülen öfke nöbetlerinin ya da iletişim kaynaklı çatışmaların azalmasına da katkı sağlayabilir.\nAynı zamanda güçlü bir dil gelişimi; okuma-yazmaya hazırlık, dikkat, hafıza ve problem çözme gibi akademik becerilerin temelini oluşturur. Çocukların okul yaşamındaki başarılarında dil becerilerinin önemli bir yeri vardır.\nDil Gelişimini Desteklemek İçin En Güçlü Araç: İletişim\nPek çok ebeveyn çocuklarının konuşmasını desteklemek için pahalı oyuncaklara ya da özel eğitim materyallerine ihtiyaç duyduğunu düşünebilir. Oysa dil gelişimini destekleyen en etkili unsur, çocukla kurulan kaliteli iletişimdir.\nGün içinde birlikte geçirilen sıradan anlar bile dil gelişimi için önemli fırsatlar sunar. Yemek hazırlarken kullanılan malzemeler hakkında konuşmak, yürüyüş sırasında görülen ağaçları, hayvanları ya da araçları birlikte incelemek, markette alışveriş yaparken ürünler hakkında sohbet etmek çocuğun kelime dağarcığını doğal yollarla zenginleştirir.\nÇocukların söylediklerini dikkatle dinlemek, göz teması kurmak ve konuşmalarına ilgi göstermek de kendilerini ifade etme isteklerini artırır. Onları sürekli düzeltmek yerine söylediklerini doğru biçimiyle tekrar etmek, hem özgüvenlerini korur hem de doğru dil modelini sunar.\nKitap Okumak Dil Gelişimini Nasıl Destekler?\nBirlikte kitap okumak, dil gelişimini destekleyen en değerli etkinliklerden biridir. Kitaplar çocuklara yeni kelimeler kazandırırken hayal güçlerini, dikkatlerini ve dinleme becerilerini de geliştirir.\nKitap okurken yalnızca metni okumak yerine resimler hakkında konuşmak, \"Sence şimdi ne olacak?\", \"Bu çocuk neden üzgün olabilir?\" ya da \"Sen olsaydın ne yapardın?\" gibi açık uçlu sorular sormak çocuğun düşünmesini ve konuşmasını teşvik eder.\nAynı kitabı defalarca okumak da oldukça değerlidir. Yetişkinler için tekrar gibi görünse de çocuklar tekrar eden hikâyeler sayesinde yeni kelimeleri daha kolay öğrenir ve olay örgüsünü anlamlandırırlar.\nOyun Dilin En Doğal Öğretmenidir\nÇocuklar oyun oynarken yalnızca eğlenmez; aynı zamanda dili aktif olarak kullanırlar. Özellikle hayali oyunlar, dil gelişimi açısından oldukça zengindir. Doktorculuk, evcilik, market ya da restoran oyunlarında çocuklar farklı roller üstlenir, diyalog kurar ve yeni ifadeler kullanmayı dener.\nKuklalarla hikâyeler oluşturmak, birlikte masallar uydurmak ya da oyuncaklarla kısa senaryolar canlandırmak çocukların hem ifade becerilerini hem de hayal güçlerini destekler.\nŞarkılar söylemek, tekerlemeler okumak ve parmak oyunları oynamak da ritim duygusunu geliştirirken yeni kelimelerin öğrenilmesini kolaylaştırır.\nGünlük Yaşamı Konuşarak Paylaşın\nDil gelişimini desteklemek için özel bir ders ortamına ihtiyaç yoktur. Günlük yaşamın içindeki küçük sohbetler bile büyük katkı sağlayabilir.\nSabah hazırlanırken günün planından bahsetmek, yemek yaparken malzemeleri isimlendirmek, birlikte fotoğraflara bakıp geçmiş anıları konuşmak ya da akşam yatmadan önce gün içinde yaşananları anlatmak çocuğun hem anlatma hem de dinleme becerilerini geliştirir.\nÇocuk konuşurken cümlesini tamamlamasına fırsat vermek de önemlidir. Bazen yetişkinler iyi niyetle çocuğun yerine konuşabilir ya da cümlesini tamamlayabilir. Oysa çocuğun düşünmesi ve kendini ifade etmesi için ona zaman tanımak, dil gelişimini destekleyen önemli bir yaklaşımdır.\nEkran Kullanımı Dil Gelişimini Destekler mi?\nEğitici içerikler belirli ölçüde fayda sağlayabilse de dil gelişimi açısından en etkili öğrenme, karşılıklı iletişimdir. Televizyon, tablet ya da telefon karşısında geçirilen süre arttıkça çocukların aktif konuşma fırsatları azalabilir.\nBir çizgi filmi birlikte izleyip sonrasında karakterler hakkında sohbet etmek ise pasif izlemekten çok daha verimli bir deneyim sunar. Çünkü çocuk, izlediği içerik üzerine düşünür, sorular sorar ve düşüncelerini ifade etme fırsatı bulur.\nNe Zaman Bir Uzmandan Destek Alınmalı?\nHer çocuğun gelişim süreci farklı olsa da bazı durumlarda bir uzmana danışmak faydalı olabilir. İsmi söylendiğinde sık sık tepki vermemesi, konuşulanları anlamakta zorlanması, yaşıtlarına göre çok sınırlı kelime kullanması, iletişim kurmaktan kaçınması ya da konuşmasının anlaşılmasının beklenenden belirgin şekilde güç olması gibi durumlarda değerlendirme yapılması önemlidir.\nErken dönemde yapılan değerlendirmeler, olası güçlüklerin daha sağlıklı şekilde ele alınmasına ve çocuğun ihtiyaçlarına uygun destek planının oluşturulmasına yardımcı olur.\nDil gelişimi, çocukların yalnızca konuşmayı öğrenme süreci değildir; düşüncelerini ifade etmeyi, duygularını paylaşmayı ve çevreleriyle anlamlı ilişkiler kurmayı öğrendikleri önemli bir gelişim alanıdır. Bu süreci desteklemek için en etkili araç ise çocuklarla kurulan sıcak, güvenli ve kaliteli iletişimdir.\nÇocuklarla sohbet etmek, birlikte kitap okumak, oyun oynamak, merak ettikleri sorulara sabırla cevap vermek ve günlük yaşamı konuşarak paylaşmak onların dil gelişimine yapılabilecek en değerli yatırımlardan biridir. Unutulmamalıdır ki çocuklar dili en iyi dinleyerek, deneyimleyerek ve kendilerini ifade edebilecekleri güvenli ilişkiler içinde öğrenirler. Bu nedenle her sohbet, her hikâye ve her oyun, onların gelişimine katkı sağlayan önemli bir fırsattır.\n",
+                    "cover": "uploads\/kids-article-05b3e36c.jpg"
+                }
+            ]
+        },
+        "team": {
+            "kicker": "Ekip",
+            "title": "Çocuklarınıza eşlik eden öğretmenler",
+            "items": [
+                {
+                    "name": "Sıdıka Çabuk",
+                    "role": "Psikolog",
+                    "tag": "Kurucu & Okul Müdürü",
+                    "avatar": ""
+                },
+                {
+                    "name": "Talip Çabuk",
+                    "role": "Klinik Psk.",
+                    "tag": "Çocuk Gelişimi Uzmanı",
+                    "avatar": ""
+                },
+                {
+                    "name": "Sude Çevik",
+                    "role": "Psikolog",
+                    "tag": "Çocuk Gelişimi Uzmanı",
+                    "avatar": "uploads\/kids-avatar-403f24e3.jpg"
+                }
+            ]
+        },
+        "reviews": {
+            "kicker": "Veli Yorumları",
+            "items": [
+                {
+                    "quote": "Kızım sabahları okula koşarak gidiyor. Öğretmenlerin ilgisi ve sıcaklığı bambaşka.",
+                    "cite": "Zeynep · Ada'nın annesi"
+                },
+                {
+                    "quote": "Oyunla öğrenme gerçekten işe yarıyor; oğlumun özgüveni belirgin biçimde arttı.",
+                    "cite": "Burak · Defne'nin babası"
+                }
+            ]
+        },
+        "contact": {
+            "kicker": "İletişim",
+            "title": "Bir tanışma randevusu alın",
+            "lead": "Okulumuzu gezmek ve programımızı yakından tanımak için sizi bekliyoruz.",
+            "address": "Zeytinköy Mah. Barbaros Blv. No: 77 Pamukkale\/DENİZLİ",
+            "phone": "0258 266 71 17",
+            "email": "info@yamac.com"
+        }
+    },
+    "counsel": {
+        "hero": {
+            "kicker": "Psikolojik Danışmanlık",
+            "title": "Kendinizi güvende hissedeceğiniz bir alan",
+            "text": "Yargılanmadan, kendi hızınızda. Uzman psikologlarımızla bireysel, çocuk-ergen ve aile görüşmelerinde yanınızdayız.",
+            "imageAlt": "Görüşme odası",
+            "stats": [
+                {
+                    "value": "%100",
+                    "label": "gizlilik"
+                },
+                {
+                    "value": "Online",
+                    "label": "& yüz yüze"
+                },
+                {
+                    "value": "7\/24",
+                    "label": "randevu talebi"
+                }
+            ],
+            "images": []
+        },
+        "program": {
+            "kicker": "Hizmetler",
+            "title": "İhtiyacınıza uygun destek",
+            "items": [
+                {
+                    "title": "Bireysel Terapi",
+                    "text": "Kaygı, stres, ilişki ve yaşam geçişlerinde bireysel destek.",
+                    "slug": "bireysel-terapi",
+                    "body": "Bireysel terapi; kaygı, stres, ilişki zorlukları ve yaşam geçişlerinde güvenli bir alan sunar.\n\nSeanslarda kendi tempo ve ihtiyaçlarınıza göre ilerler; yargılanmadan dinlendiğiniz bir süreç hedeflenir.\n\nİlk adım çoğu zaman cesaret ister. Bu yazıda sürecin nasıl işlediğine dair sade bir yol haritası bulabilirsiniz.",
+                    "cover": ""
+                },
+                {
+                    "title": "Çocuk & Ergen",
+                    "text": "Oyun terapisi ve gelişime duyarlı görüşmelerle güvenli destek.",
+                    "slug": "cocuk-ergen",
+                    "body": "Çocuk ve ergenlerle çalışmada oyun, güven ve yaşa uygun iletişim esastır.\n\nDuygu düzenleme, okula uyum, arkadaşlık ilişkileri ve ergenlikte kimlik arayışı gibi konularda uzman desteği fark yaratabilir.\n\nAile ile iş birliği, çocuğun\/ergenin kendini güvende hissetmesini güçlendirir.",
+                    "cover": ""
+                },
+                {
+                    "title": "Aile & Çift Görüşmeleri",
+                    "text": "İletişimi onaran, birlikte çözüm üreten oturumlar.",
+                    "slug": "aile-cift-gorusmeleri",
+                    "body": "Aile ve çift görüşmeleri; iletişimi onaran, birlikte çözüm üreten bir çerçeve sunar.\n\nÇatışma döngülerini fark etmek, sınırları sağlıklı kurmak ve birbirini anlamak için yapılandırılmış seanslar rehberlik eder.\n\nAmacımız “haklı çıkmak” değil; daha anlaşılır ve sürdürülebilir bir ilişki dili kurmaktır.",
+                    "cover": ""
+                },
+                {
+                    "title": "Online Görüşme",
+                    "text": "Dilediğiniz yerden, gizliliğe saygılı çevrimiçi seanslar.",
+                    "slug": "online-gorusme",
+                    "body": "Online görüşme; dilediğiniz yerden, gizliliğe saygılı şekilde destek almanızı sağlar.\n\nYüz yüze seanslarla aynı etik ilkeler geçerlidir. Sessiz ve özel bir alan, stabil internet ve kamera\/kulaklık yeterlidir.\n\nUzakta olsanız da bağın ve sürecin devam edebilmesi için pratik bir seçenektir.",
+                    "cover": ""
+                }
+            ]
+        },
+        "team": {
+            "kicker": "Uzmanlar",
+            "title": "Size eşlik eden ekip",
+            "items": [
+                {
+                    "name": "Dr. Selin Kayalar",
+                    "role": "Klinik Psikolog",
+                    "tag": "Yetişkin & Çift",
+                    "avatar": ""
+                },
+                {
+                    "name": "Ahmet Öztürk",
+                    "role": "Uzman Psikolog",
+                    "tag": "Çocuk & Ergen",
+                    "avatar": "uploads\/counsel-avatar-9c063bf6.jpg"
+                },
+                {
+                    "name": "Naz Aydın",
+                    "role": "Psikolojik Danışman",
+                    "tag": "Aile Danışmanlığı",
+                    "avatar": ""
+                }
+            ]
+        },
+        "reviews": {
+            "kicker": "Danışan Deneyimleri",
+            "items": [
+                {
+                    "quote": "İlk kez bir yerde gerçekten dinlendiğimi hissettim. Yargısız ve güvenli bir alan.",
+                    "cite": "Anonim danışan"
+                },
+                {
+                    "quote": "Görüşmeler hayatımda somut bir fark yarattı; kendime daha şefkatli yaklaşıyorum.",
+                    "cite": "Anonim danışan"
+                }
+            ]
+        },
+        "contact": {
+            "kicker": "İletişim",
+            "title": "Görüşme talebi oluşturun",
+            "lead": "İlk adımı atmak cesaret ister. Talebinizi bırakın, uygun uzmanımızla sizi gizlilik içinde eşleştirelim.",
+            "address": "Bağdat Cad. No:00, İstanbul",
+            "phone": "0212 000 00 00",
+            "email": "destek@yamac.com"
+        }
+    }
+}
