@@ -227,6 +227,8 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
   position: relative;
   overflow: hidden;
   border: none;
+  -webkit-appearance: none;
+  appearance: none;
   text-align: center;
   padding: clamp(48px, 8vh, 96px) clamp(24px, 4vw, 56px);
   display: flex;
@@ -234,6 +236,7 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
   align-items: center;
   justify-content: center;
   font: inherit;
+  -webkit-tap-highlight-color: transparent;
 }
 .panel-kids { background: var(--kids); color: var(--kids-dark); }
 .panel-counsel { background: var(--counsel); color: var(--counsel-dark); }
@@ -702,7 +705,9 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
     height: auto;
     transform: none;
     z-index: 20;
-    overflow: visible;
+    /* Uzun orta ışını peach içeriğe sokma */
+    overflow: hidden;
+    max-height: calc(min(88vw, 360px) * 0.55);
   }
 
   .home-sun .sun-css { display: none; }
@@ -719,6 +724,8 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
     vertical-align: top;
     /* Düz kenar viewport tepesine gelsin */
     margin-top: calc(-1 * min(88vw, 360px) * 0.31);
+    /* Kısa ışınlar kalsın, uzun dikey ışın kesilsin */
+    clip-path: inset(0 0 36% 0);
   }
 
   .home-divider { display: none; }
@@ -730,12 +737,12 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
     position: relative;
     z-index: 1;
     min-height: 0;
-    /* Çapraz: peach üst-sol (daha geniş), mavi alt-sağ */
+    /* Çapraz: peach üst-sol / mavi alt-sağ — 1% yumuşak geçiş (Safari jagged edge) */
     background: linear-gradient(
       148deg,
       var(--kids) 0%,
-      var(--kids) 48%,
-      var(--counsel) 48%,
+      var(--kids) 47.6%,
+      var(--counsel) 48.4%,
       var(--counsel) 100%
     );
   }
@@ -744,9 +751,10 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
     background: transparent;
     min-height: 0;
     padding: 12px 18px;
+    overflow: visible;
   }
 
-  /* Kids: yazı sol, logo sağ — mor/mavi işaretli bölgeye (güneş altında biraz aşağı) */
+  /* Kids: yazı sol, logo sağ — logo başlık hizasında, CTA ile çakışmasın */
   .panel-kids {
     flex: 0 0 auto;
     max-height: 42dvh;
@@ -754,11 +762,12 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
     flex-wrap: nowrap;
     align-items: flex-start;
     justify-content: flex-start;
-    gap: 8px;
+    gap: 12px;
     text-align: left;
-    padding-top: calc(min(88vw, 360px) * 0.42 + 12px);
+    padding-top: calc(min(88vw, 360px) * 0.40 + 8px);
     padding-bottom: 8px;
-    overflow: hidden;
+    padding-right: 14px;
+    overflow: visible;
   }
 
   .panel-kids .panel-body {
@@ -766,13 +775,15 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
     flex: 1 1 auto;
     align-items: flex-start;
     min-width: 0;
-    max-width: none;
+    max-width: min(58vw, 220px);
   }
 
   .panel-kids .panel-logo-wrap {
     order: 2;
     flex: 0 0 auto;
-    margin: 4px 0 0;
+    width: clamp(80px, 22vw, 100px);
+    margin: 2px 0 0;
+    align-self: flex-start;
   }
 
   .panel-kids .panel-kicker { margin-bottom: 4px; }
@@ -786,7 +797,7 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
     flex-wrap: nowrap;
     align-items: center;
     justify-content: flex-start;
-    gap: 8px;
+    gap: 10px;
     text-align: left;
     /* Diagonalı geç; alt kenara yapışma — ortadaki mavi alan */
     padding-top: clamp(28px, 6vh, 56px);
@@ -796,6 +807,7 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
   .panel-counsel .panel-logo-wrap {
     order: 1;
     flex: 0 0 auto;
+    width: clamp(88px, 26vw, 118px);
     margin: 4px 0 0;
   }
 
@@ -812,7 +824,7 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
   }
 
   .panel-logo-wrap {
-    width: clamp(96px, 28vw, 128px);
+    width: clamp(88px, 26vw, 118px);
   }
 
   /* Gerçek logolar kendi rozetine sahip; beyaz daire kapalı */
@@ -822,6 +834,7 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
 
   .panel-logo {
     width: 100%;
+    display: block;
   }
 
   /* Mobile’da counsel optik kaydırma gerekmez; satır düzeni dengeli */
@@ -851,7 +864,10 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
   .panel-cta {
     padding: 10px 16px;
     font-size: 12px;
-    box-shadow: 0 2px 10px rgba(42, 37, 34, 0.08);
+    box-shadow: none;
+    position: relative;
+    z-index: 1;
+    max-width: 100%;
   }
 
   .main-nav { display: none; }
