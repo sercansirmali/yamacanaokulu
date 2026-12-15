@@ -705,9 +705,7 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
     height: auto;
     transform: none;
     z-index: 20;
-    /* Uzun orta ışını peach içeriğe sokma */
-    overflow: hidden;
-    max-height: calc(min(88vw, 360px) * 0.55);
+    overflow: visible;
   }
 
   .home-sun .sun-css { display: none; }
@@ -724,8 +722,11 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
     vertical-align: top;
     /* Düz kenar viewport tepesine gelsin */
     margin-top: calc(-1 * min(88vw, 360px) * 0.31);
-    /* Kısa ışınlar kalsın, uzun dikey ışın kesilsin */
-    clip-path: inset(0 0 36% 0);
+    /*
+      Daire + kısa ışınlar görünsün; yalnızca SVG’nin en altındaki
+      uzun orta ışın ucu kesilsin (içeriğe dikey çizgi olarak inmesin).
+    */
+    clip-path: inset(0 0 12% 0);
   }
 
   .home-divider { display: none; }
