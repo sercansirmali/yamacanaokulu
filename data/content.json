@@ -189,19 +189,19 @@
             "title": "Size eşlik eden ekip",
             "items": [
                 {
-                    "name": "Dr. Selin Kayalar",
+                    "name": "Dr. **** ****",
                     "role": "Klinik Psikolog",
                     "tag": "Yetişkin & Çift",
                     "avatar": ""
                 },
                 {
-                    "name": "Ahmet Öztürk",
+                    "name": "***** *****",
                     "role": "Uzman Psikolog",
                     "tag": "Çocuk & Ergen",
                     "avatar": "uploads\/counsel-avatar-9c063bf6.jpg"
                 },
                 {
-                    "name": "Naz Aydın",
+                    "name": "*****",
                     "role": "Psikolojik Danışman",
                     "tag": "Aile Danışmanlığı",
                     "avatar": ""
@@ -225,9 +225,9 @@
             "kicker": "İletişim",
             "title": "Görüşme talebi oluşturun",
             "lead": "İlk adımı atmak cesaret ister. Talebinizi bırakın, uygun uzmanımızla sizi gizlilik içinde eşleştirelim.",
-            "address": "Bağdat Cad. No:00, İstanbul",
-            "phone": "0212 000 00 00",
-            "email": "destek@yamac.com"
+            "address": " Denizli",
+            "phone": "0258 000 00 00",
+            "email": "@"
         }
     }
 }
