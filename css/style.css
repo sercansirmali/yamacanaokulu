@@ -879,3 +879,265 @@ body:has(#home .panel-counsel:hover) .home-sun .ray-left .ray-beam {
   .hero-stats { flex-wrap: wrap; gap: 28px; }
 }
 
+
+/* ============================================================
+   ANAOKULU — yeni tasarım (şeftali / turuncu, yuvarlak hatlar)
+   Yalnızca #kids ve kids makale sayfası; danışmanlık etkilenmez.
+   ============================================================ */
+#kids {
+  --k-ink: #2C2A4A;
+  --k-soft: #6E6679;
+  --k-orange: #F15A24;
+  --k-orange-2: #EE6A2C;
+  --k-peach: #FFE6D8;
+  --k-peach-2: #FFF1E8;
+  --k-cream: #FFF8F3;
+  font-family: 'Nunito', 'Poppins', system-ui, sans-serif;
+  color: var(--k-ink);
+  background: var(--k-cream);
+}
+#article.kids { --k-ink: #2C2A4A; --k-orange: #F15A24; --k-cream: #FFF8F3; }
+#kids h1, #kids h2, #kids h3 { font-family: 'Nunito', 'Poppins', system-ui, sans-serif; }
+#kids section[id] { scroll-margin-top: 74px; }
+#kids .k-wrap { max-width: var(--maxw); margin: 0 auto; }
+#kids svg { display: block; }
+
+/* ---- Header (anaokulu + kids makale sayfası) ---- */
+#kids .site-header,
+#article.kids .site-header {
+  background: rgba(255, 232, 219, .92);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--k-ink, #2C2A4A);
+  padding: 12px 6vw;
+  font-family: 'Nunito', 'Poppins', system-ui, sans-serif;
+}
+#kids .k-logo { align-items: center; gap: 10px; }
+#kids .k-logo-sun { width: 38px; height: 38px; flex: 0 0 auto; }
+#kids .k-logo-text { display: flex; flex-direction: column; line-height: 1; }
+#kids .k-logo .brand, #article.kids .logo .brand { font-size: 24px; font-weight: 800; color: var(--k-orange); letter-spacing: -.01em; }
+#kids .k-logo .logo-sub { font-size: 13px; font-weight: 700; color: var(--k-ink); opacity: 1; margin-top: 2px; }
+#article.kids .logo-sub { color: var(--k-ink, #2C2A4A); }
+#kids .k-nav { gap: 34px; font-size: 13px; font-weight: 700; }
+#kids .k-nav a { color: var(--k-ink); opacity: .9; }
+#kids .k-nav a:hover { color: var(--k-orange); opacity: 1; }
+#kids .k-back, #article.kids .back-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 12px; font-weight: 700; color: var(--k-orange); opacity: 1;
+}
+#kids .k-back svg { width: 16px; height: 16px; }
+#kids .header-actions { gap: 18px; }
+
+/* ---- Butonlar ---- */
+#kids .k-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  font-family: inherit; font-weight: 800; font-size: 13px; line-height: 1;
+  padding: 14px 24px; border-radius: 999px; border: 2px solid transparent;
+  text-decoration: none; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+#kids .k-btn:hover { transform: translateY(-1px); }
+#kids .k-btn-solid { background: var(--k-orange-2); color: #fff; box-shadow: 0 10px 20px -12px rgba(241, 90, 36, .9); }
+#kids .k-btn-solid:hover { background: var(--k-orange); }
+#kids .k-btn-outline { background: rgba(255, 255, 255, .6); color: var(--k-orange); border-color: var(--k-orange-2); }
+#kids .k-btn-outline:hover { background: #fff; }
+#kids .k-btn-sm { padding: 11px 20px; font-size: 12px; }
+#kids .k-btn-block { width: 100%; padding: 16px; font-size: 14px; border-radius: 12px; }
+#kids .k-ar { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---- Ortak tipografi ---- */
+#kids .k-kicker { font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 14px; }
+#kids .k-kicker-pill {
+  display: inline-block; color: var(--k-orange); background: #FFE3D2;
+  padding: 6px 12px; border-radius: 999px; font-size: 10px; letter-spacing: .14em;
+}
+#kids .k-h2 { font-size: clamp(26px, 3vw, 36px); font-weight: 800; line-height: 1.12; letter-spacing: -.01em; margin: 0 0 14px; color: var(--k-ink); }
+#kids .k-text { font-size: 14px; line-height: 1.65; color: var(--k-soft); margin: 0 0 22px; max-width: 46ch; font-weight: 600; }
+#kids .k-section { padding: 36px 6vw; position: relative; }
+
+/* ---- Hero ---- */
+#kids .k-hero {
+  background: linear-gradient(180deg, #FFE4D4 0%, #FFEDE2 100%);
+  padding: 42px 6vw 64px; border-radius: 0 0 48px 48px; position: relative; overflow: hidden;
+}
+#kids .k-hero-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 40px; align-items: center; }
+#kids .k-hero-copy { position: relative; }
+#kids .k-deco { position: absolute; pointer-events: none; }
+#kids .k-deco-heart { width: 40px; right: 10%; top: 28px; transform: rotate(14deg); }
+#kids .k-hero .k-kicker { color: #8A6E5E; margin-bottom: 16px; }
+#kids .k-h1 { font-size: clamp(36px, 4.4vw, 54px); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; margin: 0 0 16px; color: var(--k-ink); }
+#kids .k-h1-a, #kids .k-h1-b { display: block; }
+#kids .k-h1-b { color: var(--k-orange); }
+#kids .k-lead { font-size: 15px; line-height: 1.6; color: var(--k-soft); font-weight: 600; margin: 0 0 24px; max-width: 40ch; opacity: 1; }
+#kids .k-btns { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+#kids .k-stats { display: flex; gap: 28px; flex-wrap: wrap; }
+#kids .k-stat { display: flex; align-items: center; gap: 10px; }
+#kids .k-stat-ic { width: 32px; height: 32px; color: var(--k-orange); flex: 0 0 auto; }
+#kids .k-stat-ic svg { width: 100%; height: 100%; stroke-width: 1.6; }
+#kids .k-stat-txt { display: flex; flex-direction: column; line-height: 1.15; }
+#kids .k-stat-txt strong { font-size: 18px; font-weight: 800; color: var(--k-ink); }
+#kids .k-stat-txt span { font-size: 10.5px; font-weight: 700; color: var(--k-soft); opacity: 1; }
+
+#kids .k-hero-media { position: relative; }
+#kids .k-deco-sun { width: 76px; right: -8px; top: -24px; z-index: 3; }
+#kids .k-deco-leaves { width: 120px; right: -14px; bottom: -22px; z-index: 3; }
+#kids .k-blob { position: relative; width: 100%; }
+#kids .k-blob .hero-slider,
+#kids .k-blob .hero-slider-viewport,
+#kids .k-blob .hero-slide .hero-img,
+#kids .k-blob .hero-img-placeholder {
+  border-radius: 62% 38% 56% 44% / 46% 52% 48% 54%;
+}
+#kids .k-blob .hero-slider { box-shadow: 0 24px 44px -26px rgba(214, 105, 60, .7); }
+#kids .k-blob .hero-slider-viewport { aspect-ratio: 11 / 9; background: #FFD9C5; }
+#kids .k-blob .hero-img-placeholder { aspect-ratio: 11 / 9; width: 100%; height: auto; }
+#kids .k-blob .hero-slider-btn { display: none; }
+#kids .k-blob .hero-slider-dots { bottom: 18px; }
+
+/* ---- Neden anaokulu ---- */
+#kids .k-why { background: var(--k-cream); padding-top: 52px; }
+#kids .k-why-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 36px; align-items: center; }
+#kids .k-why-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+#kids .k-card { border-radius: 18px; padding: 18px 18px 20px; --c: #F15A24; }
+#kids .k-card--pink   { background: #FFDDE0; --c: #E5586B; }
+#kids .k-card--orange { background: #FFE3CC; --c: #F15A24; }
+#kids .k-card--blue   { background: #DCEBFB; --c: #3B7FD0; }
+#kids .k-card--green  { background: #DDF2E3; --c: #3E9C73; }
+#kids .k-card-ic { display: block; width: 28px; height: 28px; color: var(--c); margin-bottom: 12px; }
+#kids .k-card-ic svg { width: 100%; height: 100%; }
+#kids .k-card h3 { font-size: 14px; font-weight: 800; margin: 0 0 4px; color: var(--k-ink); }
+#kids .k-card h3 a { color: inherit; text-decoration: none; }
+#kids .k-card h3 a:hover { color: var(--c); text-decoration: none; }
+#kids .k-card p { font-size: 11.5px; line-height: 1.5; font-weight: 600; color: var(--k-soft); margin: 0; }
+
+/* ---- Nasıl bir anaokulu ---- */
+#kids .k-approach {
+  background: var(--k-peach); margin: 18px 3vw; padding: 36px 3vw; border-radius: 40px;
+}
+#kids .k-approach-grid { display: grid; grid-template-columns: .85fr 1.1fr .8fr; gap: 36px; align-items: center; }
+#kids .k-approach-media { position: relative; }
+#kids .k-approach-img, #kids .k-approach-ph {
+  width: 100%; aspect-ratio: 1 / .9; object-fit: cover;
+  border-radius: 58% 42% 52% 48% / 52% 48% 52% 48%;
+}
+#kids .k-approach-img { box-shadow: 0 18px 36px -24px rgba(214, 105, 60, .7); }
+#kids .k-approach-ph { border-radius: 58% 42% 52% 48% / 52% 48% 52% 48%; }
+#kids .k-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+#kids .k-points li { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 800; }
+#kids .k-check { width: 22px; height: 22px; border-radius: 50%; background: #FFB347; color: #fff; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+#kids .k-check svg { width: 13px; height: 13px; stroke-width: 3; }
+#kids .k-quote { margin: 0; padding: 0 0 0 36px; border-left: 2px dashed rgba(241, 90, 36, .35); }
+#kids .k-quote p { font-family: 'Caveat', 'Nunito', cursive; font-weight: 700; font-size: clamp(28px, 3vw, 38px); line-height: 1.12; color: #2C2A4A; margin: 0 0 8px; }
+#kids .k-quote svg { width: 100px; height: 16px; }
+
+/* ---- Uzman kadro ---- */
+#kids .k-team { background: var(--k-cream); }
+#kids .k-team-top { display: grid; grid-template-columns: .7fr 1.3fr; gap: 36px; align-items: center; }
+#kids .k-team-media { position: relative; }
+#kids .k-team-img, #kids .k-team-ph {
+  width: 100%; aspect-ratio: 16 / 7; object-fit: cover; border-radius: 24px;
+}
+#kids .k-approach-img, #kids .k-team-img { display: block; }
+#kids .k-team-ph { background: rgba(255, 214, 190, .5); border: 2px dashed rgba(241, 90, 36, .35); color: var(--k-orange); }
+#kids .k-team-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 28px; }
+#kids .k-member { background: #fff; border-radius: 20px; padding: 16px 18px; display: flex; align-items: center; gap: 14px; box-shadow: 0 14px 30px -24px rgba(214, 105, 60, .6); }
+#kids .k-avatar {
+  width: 54px; height: 54px; border-radius: 50%; flex: 0 0 auto; overflow: hidden;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: #FFC9A8; color: var(--k-orange); font-weight: 800; font-size: 18px;
+}
+#kids .k-avatar.has-img { background: none; }
+#kids .k-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#kids .k-member h3 { font-size: 14px; font-weight: 800; margin: 0 0 2px; color: var(--k-ink); }
+#kids .k-role { font-size: 12px; font-weight: 800; color: var(--k-orange); }
+#kids .k-tag { font-size: 11px; font-weight: 700; color: var(--k-soft); }
+
+/* ---- Veli yorumları ---- */
+#kids .k-reviews { background: var(--k-peach-2); margin: 0 3vw; border-radius: 36px; padding: 40px 3vw; }
+#kids .k-reviews-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 36px; align-items: center; }
+#kids .k-slider { min-width: 0; }
+#kids .k-slider-viewport { overflow: hidden; padding: 10px; margin: -10px; }
+#kids .k-slider-track { display: flex; gap: 16px; transition: transform .55s ease; }
+#kids .k-review {
+  flex: 0 0 calc((100% - 16px) / 2); margin: 0; background: #fff; border-radius: 18px; padding: 22px;
+  box-shadow: 0 14px 30px -24px rgba(214, 105, 60, .6); display: flex; flex-direction: column;
+}
+#kids .k-review-q { width: 22px; height: 22px; color: var(--k-orange); margin-bottom: 8px; }
+#kids .k-review-q svg { width: 100%; height: 100%; }
+#kids .k-review p { font-family: inherit; font-weight: 600; font-size: 13px; line-height: 1.6; color: var(--k-ink); margin: 0 0 18px; letter-spacing: 0; flex: 1; }
+#kids .k-review footer { display: flex; align-items: center; gap: 10px; }
+#kids .k-avatar-sm { width: 36px; height: 36px; font-size: 13px; }
+#kids .k-review-who { display: flex; flex-direction: column; line-height: 1.25; }
+#kids .k-review-who strong { font-size: 12px; font-weight: 800; }
+#kids .k-review-who span { font-size: 11px; font-weight: 700; color: var(--k-soft); }
+#kids .k-slider-dots { display: flex; justify-content: center; gap: 8px; margin-top: 18px; }
+#kids .k-slider-dots[hidden] { display: none; }
+#kids .k-dot { width: 7px; height: 7px; border-radius: 50%; border: 0; padding: 0; background: #F6C3A8; cursor: pointer; transition: background .2s, transform .2s; }
+#kids .k-dot.is-active { background: var(--k-orange); transform: scale(1.25); }
+
+/* ---- İletişim ---- */
+#kids .k-contact { background: var(--k-cream); padding-top: 48px; padding-bottom: 56px; }
+#kids .k-contact-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 40px; align-items: center; }
+#kids .k-contact-copy { position: relative; min-height: 280px; }
+#kids .k-contact-info { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; line-height: 1.4; font-size: 13px; font-weight: 700; color: var(--k-ink); }
+#kids .k-contact-info li { display: flex; align-items: center; gap: 10px; }
+#kids .k-ci { width: 18px; height: 18px; color: var(--k-orange); flex: 0 0 auto; }
+#kids .k-ci svg { width: 100%; height: 100%; }
+#kids .k-deco-plane { width: 130px; right: 6%; bottom: -6px; }
+
+#kids .form-card { background: #fff; border-radius: 22px; padding: 28px; box-shadow: 0 24px 50px -30px rgba(214, 105, 60, .55); }
+#kids .contact-form label { font-size: 11px; font-weight: 800; color: var(--k-ink); margin-bottom: 14px; }
+#kids .contact-form input, #kids .contact-form select, #kids .contact-form textarea {
+  margin-top: 6px; padding: 12px 14px; border: 1.5px solid #F6E3D6; border-radius: 10px;
+  background: #FFF8F3; font-size: 12.5px; font-weight: 600; font-family: inherit; color: var(--k-ink);
+}
+#kids .contact-form input::placeholder, #kids .contact-form textarea::placeholder { color: #B9AAA0; }
+#kids .contact-form :focus { border-color: var(--k-orange); background: #fff; }
+#kids .form-success .check { background: var(--k-orange); }
+#kids .form-success h3 { font-family: inherit; }
+
+/* ---- Footer ---- */
+#kids .k-footer { background: #2B2523; color: #EADFD6; padding: 30px 6vw; }
+#kids .k-footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+#kids .k-footer-brand { display: flex; flex-direction: column; line-height: 1.1; }
+#kids .k-footer-brand .brand-light { font-size: 24px; font-weight: 800; color: #fff; }
+#kids .k-footer-sub { font-size: 14px; font-weight: 800; color: #fff; }
+#kids .k-footer-links { display: flex; gap: 32px; font-size: 12px; font-weight: 700; }
+#kids .k-footer-links a { color: #EADFD6; text-decoration: none; }
+#kids .k-footer-links a:hover { color: #fff; }
+#kids .k-footer-copy { display: flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 600; opacity: .9; }
+#kids .k-footer-copy svg { width: 28px; height: 26px; }
+
+/* ---- Kids makale sayfası uyumu ---- */
+#article.kids .article-page { font-family: 'Nunito', 'Poppins', system-ui, sans-serif; background: var(--k-cream, #FFF8F3); }
+#article.kids .article-page .kicker { color: #F15A24; }
+#article.kids .article-page h1 { font-family: 'Nunito', 'Poppins', system-ui, sans-serif; font-weight: 800; color: #2C2A4A; }
+
+/* ---- Anaokulu responsive ---- */
+@media (max-width: 900px) {
+  #kids .k-approach-grid { grid-template-columns: 1fr 1fr; }
+  #kids .k-quote { grid-column: 1 / -1; border-left: 0; border-top: 2px dashed rgba(241, 90, 36, .35); padding: 22px 0 0; }
+  #kids .k-team-cards { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 860px) {
+  #kids .k-hero-grid, #kids .k-why-grid, #kids .k-approach-grid, #kids .k-team-top,
+  #kids .k-reviews-grid, #kids .k-contact-grid { grid-template-columns: 1fr; gap: 28px; }
+  #kids .k-hero { padding: 28px 6vw 48px; border-radius: 0 0 32px 32px; }
+  #kids .k-deco-heart { right: 4%; top: -4px; }
+  #kids .k-deco-sun { right: 0; width: 60px; top: -18px; }
+  #kids .k-deco-leaves { width: 90px; right: -4px; }
+  #kids .k-why-cards { grid-template-columns: 1fr 1fr; }
+  #kids .k-approach, #kids .k-reviews { margin-left: 3vw; margin-right: 3vw; padding: 28px 5vw; }
+  #kids .k-review { flex-basis: 100%; }
+  #kids .k-team-cards { grid-template-columns: 1fr; }
+  #kids .k-contact-copy { min-height: 0; padding-bottom: 80px; }
+  #kids .k-footer-row { flex-direction: column; text-align: center; }
+  #kids .k-back span { display: none; }
+  #kids .site-header { padding: 10px 5vw; }
+  #kids .header-actions { gap: 12px; }
+  #kids .hero-img { aspect-ratio: auto; }
+}
+@media (max-width: 480px) {
+  #kids .k-why-cards { grid-template-columns: 1fr; }
+  #kids .field-row { grid-template-columns: 1fr; gap: 0; }
+  #kids .k-stats { gap: 18px; }
+}

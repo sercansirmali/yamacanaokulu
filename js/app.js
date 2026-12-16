@@ -27,6 +27,8 @@
     }
     window.scrollTo(0, 0);
     updateHomeScrollHint();
+    // Gizli ekrandayken ölçülemeyen bileşenler (yorum slaytı) yeniden hesaplansın
+    window.dispatchEvent(new Event('resize'));
   }
 
   function updateHomeScrollHint() {
@@ -117,6 +119,69 @@
 
   function bindHeroSliders() {
     document.querySelectorAll('[data-hero-slider]').forEach(initHeroSlider);
+  }
+
+  /** Veli yorumları slaytı: masaüstünde 2, mobilde 1 kart; nokta göstergeli. */
+  function initReviewSlider(root) {
+    var track = root.querySelector('.k-slider-track');
+    var dotsWrap = root.querySelector('.k-slider-dots');
+    if (!track || !dotsWrap) return;
+    var cards = track.children;
+    var index = 0;
+    var timer = null;
+    var pages = 1;
+
+    function perView() {
+      return window.matchMedia('(max-width: 860px)').matches ? 1 : 2;
+    }
+
+    function build() {
+      pages = Math.max(1, cards.length - perView() + 1);
+      index = Math.min(index, pages - 1);
+      dotsWrap.innerHTML = '';
+      dotsWrap.hidden = pages <= 1;
+      for (var i = 0; i < pages; i++) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'k-dot';
+        dot.setAttribute('aria-label', 'Yorum ' + (i + 1));
+        dot.addEventListener('click', (function (n) {
+          return function () { goTo(n); start(); };
+        })(i));
+        dotsWrap.appendChild(dot);
+      }
+      goTo(index);
+    }
+
+    function goTo(i) {
+      index = (i + pages) % pages;
+      var step = cards.length ? cards[0].getBoundingClientRect().width : 0;
+      var gap = parseFloat(window.getComputedStyle(track).columnGap || window.getComputedStyle(track).gap) || 0;
+      track.style.transform = 'translateX(' + (-index * (step + gap)) + 'px)';
+      Array.prototype.forEach.call(dotsWrap.children, function (dot, n) {
+        dot.classList.toggle('is-active', n === index);
+      });
+    }
+
+    function stop() {
+      if (timer) clearInterval(timer);
+      timer = null;
+    }
+
+    function start() {
+      stop();
+      if (pages > 1) timer = setInterval(function () { goTo(index + 1); }, 6000);
+    }
+
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', start);
+    window.addEventListener('resize', build);
+    build();
+    start();
+  }
+
+  function bindReviewSliders() {
+    document.querySelectorAll('[data-k-slider]').forEach(initReviewSlider);
   }
 
   function findArticle(section, slug) {
@@ -226,6 +291,7 @@
 
     bindSunRayHover();
     bindHeroSliders();
+    bindReviewSliders();
     bindArticles();
     bindHomeScrollHint();
     inlineHomeSunSvg();

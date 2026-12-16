@@ -27,6 +27,31 @@
       .join('');
   }
 
+  /* ---- Anaokulu için inline SVG ikonlar (JSON'daki "icon" alanı ile eşleşir) ---- */
+  function svg(inner) {
+    return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" ' +
+      'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + inner + '</svg>';
+  }
+
+  var ICONS = {
+    brain: svg('<path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 5 1V5a2 2 0 0 0-2-1z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-5 1V5a2 2 0 0 1 2-1z"/><path d="M9 9h1M14 9h1M9 14h1M14 14h1"/>'),
+    heart: svg('<path d="M12 20C5 15 3 11.500 3 8.500A4.500 4.500 0 0 1 7.500 4c1.800 0 3.500 1 4.500 2.700C13 5 14.700 4 16.500 4A4.500 4.500 0 0 1 21 8.500C21 11.500 19 15 12 20z"/>'),
+    people: svg('<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.300 2.700-6 6-6s6 2.700 6 6"/><circle cx="17" cy="9" r="2.300"/><path d="M16 14.200c2.800-.5 5 1.600 5 4.800"/>'),
+    sprout: svg('<path d="M12 21v-9"/><path d="M12 12C12 8 9 5.500 4.500 5.500 4.500 9.500 7.500 12 12 12z"/><path d="M12 14c0-3 2.300-5 6-5 0 3.300-2.400 5-6 5z"/>'),
+    smile: svg('<circle cx="12" cy="12" r="9"/><path d="M8.500 14c1 1.500 2.200 2.200 3.500 2.200s2.500-.7 3.500-2.200"/><path d="M9 9.500h.01M15 9.500h.01"/>'),
+    star: svg('<path d="M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.800L12 16.800 6.800 19.600l1-5.800L3.500 9.700l5.900-.8z"/>'),
+    home: svg('<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>'),
+    check: svg('<path d="M5 12.500l4.500 4.500L19 7.500"/>'),
+    pin: svg('<path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/>'),
+    phone: svg('<path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>'),
+    mail: svg('<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/>'),
+    quote: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 18v-5.500C4 8.500 6 6 9.500 5l.7 1.700C8.400 7.400 7.600 8.800 7.500 10.500H10V18H4zm9 0v-5.500c0-4 2-6.500 5.500-7.500l.7 1.700c-1.800.7-2.600 2.100-2.700 3.800H19V18h-6z"/></svg>'
+  };
+
+  function icon(name) {
+    return ICONS[name] || '';
+  }
+
   function setText(el, value, html) {
     if (value === undefined || value === null) return;
     if (html) {
@@ -53,6 +78,40 @@
       }
 
       setText(el, value, useHtml);
+    });
+
+    // Alt metni, bağlantı, placeholder ve select seçenekleri JSON'dan
+    document.querySelectorAll('[data-alt-field]').forEach(function (el) {
+      var v = getByPath(data, el.getAttribute('data-alt-field'));
+      if (v) el.setAttribute('alt', v);
+    });
+    document.querySelectorAll('[data-href-field]').forEach(function (el) {
+      var v = getByPath(data, el.getAttribute('data-href-field'));
+      if (v) el.setAttribute('href', v);
+    });
+    document.querySelectorAll('[data-placeholder-field]').forEach(function (el) {
+      var v = getByPath(data, el.getAttribute('data-placeholder-field'));
+      if (v) el.setAttribute('placeholder', v);
+    });
+    document.querySelectorAll('[data-options-field]').forEach(function (el) {
+      var list = getByPath(data, el.getAttribute('data-options-field'));
+      if (!list || !list.length) return;
+      el.innerHTML = list.map(function (opt) {
+        return '<option>' + escapeHtml(opt) + '</option>';
+      }).join('');
+    });
+  }
+
+  /** Menü / footer bağlantıları: { label, href } veya { label, go } */
+  function renderLinks(data) {
+    document.querySelectorAll('[data-render-links]').forEach(function (container) {
+      var links = getByPath(data, container.getAttribute('data-render-links')) || [];
+      container.innerHTML = links.map(function (link) {
+        var target = link.go
+          ? 'href="#" data-go="' + escapeHtml(link.go) + '"'
+          : 'href="' + escapeHtml(link.href || '#') + '"';
+        return '<a ' + target + '>' + link.label + '</a>';
+      }).join('');
     });
   }
 
@@ -113,6 +172,10 @@
       var path = container.getAttribute('data-render-stats');
       var stats = getByPath(data, path) || [];
       container.innerHTML = stats.map(function (stat) {
+        if (stat.icon) {
+          return '<div class="k-stat"><span class="k-stat-ic">' + icon(stat.icon) + '</span>' +
+            '<span class="k-stat-txt"><strong>' + stat.value + '</strong><span>' + stat.label + '</span></span></div>';
+        }
         return '<div><strong>' + stat.value + '</strong><span>' + stat.label + '</span></div>';
       }).join('');
     });
@@ -141,6 +204,16 @@
   function renderProgramCards(container, items, section) {
     container.innerHTML = (items || []).map(function (item, i) {
       var slug = item.slug || String(i);
+      if (section === 'kids') {
+        return (
+          '<article class="k-card k-card--' + escapeHtml(item.color || 'orange') + '">' +
+            '<span class="k-card-ic">' + icon(item.icon || 'star') + '</span>' +
+            '<h3><a class="program-card-link" href="#article" data-article-section="' + section +
+              '" data-article-slug="' + escapeHtml(slug) + '">' + item.title + '</a></h3>' +
+            '<p>' + item.text + '</p>' +
+          '</article>'
+        );
+      }
       return (
         '<article class="program-card">' +
           '<span class="num">' + padNum(i + 1) + '</span>' +
@@ -152,8 +225,23 @@
     }).join('');
   }
 
-  function renderTeamCards(container, items) {
+  function renderTeamCards(container, items, section) {
     container.innerHTML = (items || []).map(function (item) {
+      if (section === 'kids') {
+        var kAvatar = item.avatar
+          ? '<img src="' + item.avatar + '" alt="' + item.name + '">'
+          : initials(item.name);
+        return (
+          '<article class="k-member">' +
+            '<span class="k-avatar' + (item.avatar ? ' has-img' : '') + '">' + kAvatar + '</span>' +
+            '<div class="k-member-txt">' +
+              '<h3>' + item.name + '</h3>' +
+              '<div class="k-role">' + item.role + '</div>' +
+              '<div class="k-tag">' + item.tag + '</div>' +
+            '</div>' +
+          '</article>'
+        );
+      }
       var avatarContent = item.avatar
         ? '<img src="' + item.avatar + '" alt="' + item.name + '">'
         : initials(item.name);
@@ -171,12 +259,33 @@
 
   function renderReviewCards(container, items) {
     container.innerHTML = (items || []).map(function (item) {
+      if (!item.cite) {
+        var who = item.avatar
+          ? '<img src="' + item.avatar + '" alt="' + (item.name || '') + '">'
+          : initials(item.name || '');
+        return (
+          '<blockquote class="k-review">' +
+            '<span class="k-review-q">' + icon('quote') + '</span>' +
+            '<p>\u201c' + item.quote + '\u201d</p>' +
+            '<footer>' +
+              '<span class="k-avatar k-avatar-sm' + (item.avatar ? ' has-img' : '') + '">' + who + '</span>' +
+              '<span class="k-review-who"><strong>' + (item.name || '') + '</strong><span>' + (item.role || '') + '</span></span>' +
+            '</footer>' +
+          '</blockquote>'
+        );
+      }
       return (
         '<blockquote class="review-card">' +
           '<p>\u201c' + item.quote + '\u201d</p>' +
           '<cite>' + item.cite + '</cite>' +
         '</blockquote>'
       );
+    }).join('');
+  }
+
+  function renderPoints(container, items) {
+    container.innerHTML = (items || []).map(function (item) {
+      return '<li><span class="k-check">' + icon(item.icon || 'check') + '</span><span>' + item.label + '</span></li>';
     }).join('');
   }
 
@@ -188,8 +297,9 @@
       var section = path.split('.')[0];
 
       if (type === 'program') renderProgramCards(container, items, section);
-      else if (type === 'team') renderTeamCards(container, items);
+      else if (type === 'team') renderTeamCards(container, items, section);
       else if (type === 'reviews') renderReviewCards(container, items);
+      else if (type === 'points') renderPoints(container, items);
     });
   }
 
@@ -201,6 +311,13 @@
       var email = getByPath(data, base + '.email');
       var list = document.querySelector('[data-contact-list="' + section + '"]');
       if (!list) return;
+      if (section === 'kids') {
+        list.innerHTML =
+          '<li><span class="k-ci">' + icon('pin') + '</span><span>' + address + '</span></li>' +
+          '<li><span class="k-ci">' + icon('phone') + '</span><span>' + phone + '</span></li>' +
+          '<li><span class="k-ci">' + icon('mail') + '</span><span>' + email + '</span></li>';
+        return;
+      }
       list.innerHTML =
         '<li>\ud83d\udccd ' + address + '</li>' +
         '<li>\ud83d\udcde ' + phone + '</li>' +
@@ -233,6 +350,7 @@
           window.YamacContent = data;
           renderHome(data);
           renderFields(data);
+          renderLinks(data);
           renderHeroImages(data);
           renderStats(data);
           renderLists(data);
