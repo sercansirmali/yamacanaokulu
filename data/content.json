@@ -293,63 +293,158 @@
         }
     },
     "counsel": {
-        "hero": {
-            "kicker": "Psikolojik Danışmanlık",
-            "title": "Kendinizi güvende hissedeceğiniz bir alan",
-            "text": "Yargılanmadan, kendi hızınızda. Uzman psikologlarımızla bireysel, çocuk-ergen ve aile görüşmelerinde yanınızdayız.",
-            "imageAlt": "Görüşme odası",
-            "stats": [
+        "nav": {
+            "logo": "images/logo-counsel-placeholder.svg",
+            "logoSub": "Psikoloji",
+            "links": [
                 {
-                    "value": "%100",
-                    "label": "gizlilik"
+                    "label": "Anasayfa",
+                    "href": "#counsel"
                 },
                 {
-                    "value": "Online",
-                    "label": "& yüz yüze"
+                    "label": "Hakkımızda",
+                    "href": "#hakkimizda"
                 },
                 {
-                    "value": "7/24",
-                    "label": "randevu talebi"
+                    "label": "Hizmetler",
+                    "href": "#hizmet"
+                },
+                {
+                    "label": "Blog",
+                    "href": "#blog"
+                },
+                {
+                    "label": "İletişim",
+                    "href": "#randevu"
                 }
             ],
+            "backLabel": "Ana sayfa",
+            "ctaLabel": "Randevu Al",
+            "ctaHref": "#randevu"
+        },
+        "hero": {
+            "kicker": "UZMAN PSİKOLOJİK DESTEK",
+            "title": "Çocuğunuzun Psikolojik Gelişimine Eşlik Ediyoruz",
+            "text": "Her çocuk, kendi yolculuğunda desteklenmeyi hak eder. Onun duygusal gelişimini anlamak, yanında olmak ve geleceğe güvenle hazırlanmasını sağlamak için buradayız.",
+            "primaryCta": {
+                "label": "Randevu Al",
+                "href": "#randevu"
+            },
+            "secondaryCta": {
+                "label": "Hizmetlerimiz",
+                "href": "#hizmet"
+            },
+            "features": [
+                {
+                    "icon": "heart",
+                    "label": "Sevgiyle Yaklaşım"
+                },
+                {
+                    "icon": "people",
+                    "label": "Uzman Kadro"
+                },
+                {
+                    "icon": "shield",
+                    "label": "Güvenli Ortam"
+                }
+            ],
+            "imageAlt": "Çocuk ve psikolojik destek",
             "images": []
         },
         "program": {
-            "kicker": "Hizmetler",
-            "title": "İhtiyacınıza uygun destek",
+            "kicker": "HİZMETLERİMİZ",
+            "title": "Psikolojik Gelişim İçin Profesyonel Destek",
+            "text": "Her yaş grubunda, bireysel ihtiyaçlara özel psikolojik danışmanlık hizmetleri sunuyoruz.",
+            "cta": {
+                "label": "Tüm Hizmetler",
+                "href": "#hizmet"
+            },
             "items": [
                 {
-                    "title": "Bireysel Terapi",
-                    "text": "Kaygı, stres, ilişki ve yaşam geçişlerinde bireysel destek.",
-                    "slug": "bireysel-terapi",
-                    "body": "Bireysel terapi; kaygı, stres, ilişki zorlukları ve yaşam geçişlerinde güvenli bir alan sunar.\n\nSeanslarda kendi tempo ve ihtiyaçlarınıza göre ilerler; yargılanmadan dinlendiğiniz bir süreç hedeflenir.\n\nİlk adım çoğu zaman cesaret ister. Bu yazıda sürecin nasıl işlediğine dair sade bir yol haritası bulabilirsiniz.",
+                    "title": "0-3 Yaş Dönemi",
+                    "text": "Bağlanma ve erken gelişim desteği.",
+                    "slug": "0-3-yas-donemi",
+                    "icon": "baby",
+                    "color": "blue",
+                    "body": "İlk üç yıl; güven duygusunun, bağlanmanın ve temel gelişim becerilerinin atıldığı çok kıymetli bir dönemdir.\n\nBu dönemde ebeveynlere, bebeğin ve küçük çocuğun ihtiyaçlarını tanıma, güvenli bağ kurma ve gelişimi doğal yollarla destekleme konularında rehberlik sunulur.\n\nBu yazının ayrıntılı içeriği yakında eklenecek.",
                     "cover": ""
                 },
                 {
                     "title": "Çocuk & Ergen",
-                    "text": "Oyun terapisi ve gelişime duyarlı görüşmelerle güvenli destek.",
+                    "text": "Duygusal ve davranışsal destek.",
                     "slug": "cocuk-ergen",
+                    "icon": "child",
+                    "color": "green",
                     "body": "Çocuk ve ergenlerle çalışmada oyun, güven ve yaşa uygun iletişim esastır.\n\nDuygu düzenleme, okula uyum, arkadaşlık ilişkileri ve ergenlikte kimlik arayışı gibi konularda uzman desteği fark yaratabilir.\n\nAile ile iş birliği, çocuğun/ergenin kendini güvende hissetmesini güçlendirir.",
                     "cover": ""
                 },
                 {
-                    "title": "Aile & Çift Görüşmeleri",
-                    "text": "İletişimi onaran, birlikte çözüm üreten oturumlar.",
-                    "slug": "aile-cift-gorusmeleri",
+                    "title": "Aile Danışmanlığı",
+                    "text": "Daha sağlıklı aile ilişkileri.",
+                    "slug": "aile-danismanligi",
+                    "icon": "family",
+                    "color": "peach",
                     "body": "Aile ve çift görüşmeleri; iletişimi onaran, birlikte çözüm üreten bir çerçeve sunar.\n\nÇatışma döngülerini fark etmek, sınırları sağlıklı kurmak ve birbirini anlamak için yapılandırılmış seanslar rehberlik eder.\n\nAmacımız “haklı çıkmak” değil; daha anlaşılır ve sürdürülebilir bir ilişki dili kurmaktır.",
                     "cover": ""
                 },
                 {
-                    "title": "Online Görüşme",
-                    "text": "Dilediğiniz yerden, gizliliğe saygılı çevrimiçi seanslar.",
-                    "slug": "online-gorusme",
-                    "body": "Online görüşme; dilediğiniz yerden, gizliliğe saygılı şekilde destek almanızı sağlar.\n\nYüz yüze seanslarla aynı etik ilkeler geçerlidir. Sessiz ve özel bir alan, stabil internet ve kamera/kulaklık yeterlidir.\n\nUzakta olsanız da bağın ve sürecin devam edebilmesi için pratik bir seçenektir.",
+                    "title": "Bireysel Danışmanlık",
+                    "text": "Kendinizi daha iyi anlamak için.",
+                    "slug": "bireysel-danismanlik",
+                    "icon": "brain",
+                    "color": "lavender",
+                    "body": "Bireysel terapi; kaygı, stres, ilişki zorlukları ve yaşam geçişlerinde güvenli bir alan sunar.\n\nSeanslarda kendi tempo ve ihtiyaçlarınıza göre ilerler; yargılanmadan dinlendiğiniz bir süreç hedeflenir.\n\nİlk adım çoğu zaman cesaret ister. Bu yazıda sürecin nasıl işlediğine dair sade bir yol haritası bulabilirsiniz.",
                     "cover": ""
                 }
             ]
         },
+        "why": {
+            "kicker": "NEDEN PSİKOLOJİK DESTEK?",
+            "title": "Çünkü Her Çocuk, Destekle Daha Güçlüdür",
+            "text": "Çocukların duygusal, zihinsel ve sosyal gelişimi için uzman desteği almak, hayat boyu sürecek sağlıklı bir gelişimin temelidir.",
+            "cta": {
+                "label": "Detayları Keşfet",
+                "href": "#hakkimizda"
+            },
+            "image": "",
+            "imageAlt": "Mutlu çocuk",
+            "points": [
+                "Duygusal dengeyi destekler",
+                "Özgüveni güçlendirir",
+                "Sosyal becerileri geliştirir",
+                "Zorlayıcı davranışlarla baş etmeyi kolaylaştırır",
+                "Geleceğe daha sağlam adımlarla ilerlemesini sağlar"
+            ]
+        },
+        "expertise": {
+            "kicker": "UZMANLIK ALANLARIMIZ",
+            "title": "Çocuğunuzun Her Adımında Yanındayız",
+            "text": "Çocuk ve ergen psikolojisi alanında deneyimli ekibimizle, ailenize profesyonel destek sunuyoruz.",
+            "cta": {
+                "label": "Hakkımızda",
+                "href": "#uzman"
+            },
+            "items": [
+                {
+                    "icon": "brain",
+                    "label": "Gelişimsel Psikoloji"
+                },
+                {
+                    "icon": "heart",
+                    "label": "Duygusal Destek"
+                },
+                {
+                    "icon": "people",
+                    "label": "Sosyal Beceri Gelişimi"
+                },
+                {
+                    "icon": "family",
+                    "label": "Aile Danışmanlığı"
+                }
+            ]
+        },
         "team": {
-            "kicker": "Uzmanlar",
+            "kicker": "UZMAN EKİBİMİZ",
             "title": "Size eşlik eden ekip",
             "items": [
                 {
@@ -373,25 +468,107 @@
             ]
         },
         "reviews": {
-            "kicker": "Danışan Deneyimleri",
+            "kicker": "DANIŞAN YORUMLARI",
+            "title": "Mutlu Ailelerden Güzel Geri Bildirimler",
+            "text": "Danışanlarımızın deneyimleri, bizim için en değerli motivasyon kaynağıdır.",
+            "cta": {
+                "label": "Tüm Yorumları Gör",
+                "href": "#deneyim"
+            },
             "items": [
                 {
                     "quote": "İlk kez bir yerde gerçekten dinlendiğimi hissettim. Yargısız ve güvenli bir alan.",
-                    "cite": "Anonim danışan"
+                    "name": "Anonim danışan",
+                    "role": "Danışan",
+                    "rating": 5,
+                    "avatar": ""
                 },
                 {
                     "quote": "Görüşmeler hayatımda somut bir fark yarattı; kendime daha şefkatli yaklaşıyorum.",
-                    "cite": "Anonim danışan"
+                    "name": "Anonim danışan",
+                    "role": "Danışan",
+                    "rating": 5,
+                    "avatar": ""
+                }
+            ]
+        },
+        "blog": {
+            "kicker": "BLOG",
+            "title": "Ailelere Yönelik Yazılar",
+            "text": "Çocuk gelişimi ve aile ilişkileri üzerine kısa notlar.",
+            "items": [
+                {
+                    "title": "Çocuğunuzla Duygular Hakkında Konuşmak",
+                    "text": "Duyguları adlandırmak, çocuğun kendini ifade etmesinin ilk adımıdır.",
+                    "slug": "duygular-hakkinda-konusmak",
+                    "cover": "",
+                    "body": "Çocuklar duygularını çoğu zaman davranışlarıyla gösterir. Onlara duygularını adlandırmayı öğretmek, kendilerini ifade etmeleri için ilk adımdır.\n\nGün içinde yaşanan küçük olaylar üzerine sohbet etmek, \"Şu an nasıl hissediyorsun?\" diye sormak ve cevabı yargılamadan dinlemek güvenli bir iletişim alanı oluşturur.\n\nBu yazı örnek bir taslaktır; ayrıntılı içerik yakında eklenecek."
+                },
+                {
+                    "title": "Ne Zaman Uzmandan Destek Almalı?",
+                    "text": "Destek istemek, bir eksiklik değil; çocuğa verilen bir değerdir.",
+                    "slug": "ne-zaman-uzmandan-destek-almali",
+                    "cover": "",
+                    "body": "Her çocuğun gelişimi kendi hızındadır. Ancak uzun süren zorlanmalar, günlük yaşamı etkileyen davranış değişiklikleri ya da aile içinde sürekli yaşanan çatışmalar olduğunda bir uzmana danışmak faydalı olabilir.\n\nErken dönemde alınan destek, çoğu zaman sürecin daha rahat ilerlemesine yardımcı olur.\n\nBu yazı örnek bir taslaktır; ayrıntılı içerik yakında eklenecek."
+                },
+                {
+                    "title": "Aile İçinde Sağlıklı İletişimin Temelleri",
+                    "text": "Dinlemek, anlamak ve birlikte çözüm üretmek.",
+                    "slug": "aile-icinde-iletisim",
+                    "cover": "",
+                    "body": "Sağlıklı iletişim; birbirini dinlemekle, duyguları fark etmekle ve sınırları saygıyla belirlemekle başlar.\n\nAile bireylerinin birbirine zaman ayırması ve ortak çözümler üretmesi, ilişkideki güveni güçlendirir.\n\nBu yazı örnek bir taslaktır; ayrıntılı içerik yakında eklenecek."
                 }
             ]
         },
         "contact": {
-            "kicker": "İletişim",
-            "title": "Görüşme talebi oluşturun",
-            "lead": "İlk adımı atmak cesaret ister. Talebinizi bırakın, uygun uzmanımızla sizi gizlilik içinde eşleştirelim.",
+            "kicker": "RANDEVU ALIN",
+            "title": "Bir Danışma Randevusu Alın",
+            "lead": "Çocuğunuzun psikolojik gelişimi için ilk adımı atın. Bizimle iletişime geçin, size en uygun uzmanı birlikte belirleyelim.",
             "address": " Denizli",
             "phone": "0258 000 00 00",
-            "email": "@"
+            "email": "@",
+            "form": {
+                "nameLabel": "Adınız",
+                "namePlaceholder": "Ad Soyad",
+                "phoneLabel": "Telefon",
+                "phonePlaceholder": "05__ ___ __ __",
+                "typeLabel": "Danışmanlık Türü",
+                "typePlaceholder": "Seçiniz",
+                "typeOptions": [
+                    "0-3 Yaş Dönemi",
+                    "Çocuk & Ergen",
+                    "Aile Danışmanlığı",
+                    "Bireysel Danışmanlık",
+                    "Online Görüşme"
+                ],
+                "messageLabel": "Mesajınız",
+                "messagePlaceholder": "Kısa bir mesaj yazabilirsiniz...",
+                "submit": "Randevu Talep Et",
+                "successTitle": "Talebiniz alındı",
+                "successText": "En kısa sürede, gizlilik içinde sizinle iletişime geçeceğiz. Kendinize iyi bakın."
+            }
+        },
+        "footer": {
+            "sub": "Psikoloji",
+            "links": [
+                {
+                    "label": "Anasayfa",
+                    "href": "#counsel"
+                },
+                {
+                    "label": "Hakkımızda",
+                    "href": "#hakkimizda"
+                },
+                {
+                    "label": "Hizmetler",
+                    "href": "#hizmet"
+                },
+                {
+                    "label": "İletişim",
+                    "href": "#randevu"
+                }
+            ],
+            "copy": "© 2026 Yamaç Psikoloji"
         }
     }
 }

@@ -84,5 +84,20 @@ Anaokulu sayfasının tüm metinleri `data/content.json` içindeki `kids` bloğu
 | `kids.contact` | Adres, telefon, e-posta ve form metinleri (`form`) |
 | `kids.footer` | Alt yazı, bağlantılar (`href` veya `go: "home"`), telif metni |
 
-- Görsel alanı (`approach.image`, `team.image`) boşsa sayfada yer tutucu gösterilir.
+### Psikoloji (`counsel`) alanları
+
+| Alan | Açıklama |
+|---|---|
+| `counsel.nav` | Logo, logo alt yazısı, menü bağlantıları (`links`), "Ana sayfa" ve randevu butonu |
+| `counsel.hero` | `title`, `text`, `primaryCta` / `secondaryCta`, `features` (`icon`: heart, people, shield), `images` (slayt) |
+| `counsel.program` | Hizmetler başlık/metin/buton + `items` (`icon`: baby, child, family, brain; `color`: blue, green, peach, lavender; `slug`, `body`, `cover` makale için) |
+| `counsel.why` | "Neden Psikolojik Destek?": `image`, `points` (madde listesi) |
+| `counsel.expertise` | Uzmanlık alanları başlığı ve 4 ikonlu kutucuk (`items`) |
+| `counsel.team` | Uzman ekip kartları (`items`: name, role, tag, avatar) |
+| `counsel.reviews` | Danışan yorumları (`items`: quote, name, role, rating 1-5, avatar) |
+| `counsel.blog` | Blog yazıları (`items`: title, text, slug, body, cover). `items` boşsa bölüm ve menüdeki "Blog" bağlantısı gizlenir |
+| `counsel.contact` | Adres, telefon, e-posta ve form metinleri (`form`, `typeOptions` ile danışmanlık türleri) |
+| `counsel.footer` | Alt yazı, bağlantılar, telif metni |
+
+- Görsel alanı (`approach.image`, `team.image`, `counsel.why.image`) boşsa sayfada yer tutucu gösterilir.
 - Veli yorumları 2'den fazlaysa slayt otomatik olarak noktalı gezinti gösterir.

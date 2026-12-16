@@ -262,18 +262,19 @@
     });
   }
 
-  function findArticle(section, slug) {
+  function findArticle(section, slug, collection) {
     var data = window.YamacContent;
-    if (!data || !data[section] || !data[section].program) return null;
-    var items = data[section].program.items || [];
+    var key = collection || 'program';
+    if (!data || !data[section] || !data[section][key]) return null;
+    var items = data[section][key].items || [];
     for (var i = 0; i < items.length; i++) {
       if ((items[i].slug || String(i)) === slug) return items[i];
     }
     return null;
   }
 
-  function openArticle(section, slug) {
-    var item = findArticle(section, slug);
+  function openArticle(section, slug, collection) {
+    var item = findArticle(section, slug, collection);
     if (!item) return;
 
     articleBackScreen = section;
@@ -289,9 +290,9 @@
     var lead = page.querySelector('[data-article-lead]');
     var cover = page.querySelector('[data-article-cover]');
     var body = page.querySelector('[data-article-body]');
-    var program = window.YamacContent[section].program || {};
+    var program = window.YamacContent[section][collection || 'program'] || {};
 
-    if (label) label.textContent = section === 'kids' ? 'Anaokulu' : 'Danışmanlık';
+    if (label) label.textContent = section === 'kids' ? 'Anaokulu' : 'Psikoloji';
     if (kicker) kicker.textContent = program.kicker || (section === 'kids' ? 'Program' : 'Hizmetler');
     if (title) title.textContent = item.title || '';
     if (lead) lead.textContent = item.text || '';
@@ -318,7 +319,11 @@
     document.querySelectorAll('[data-article-section]').forEach(function (link) {
       link.addEventListener('click', function (e) {
         e.preventDefault();
-        openArticle(link.getAttribute('data-article-section'), link.getAttribute('data-article-slug'));
+        openArticle(
+          link.getAttribute('data-article-section'),
+          link.getAttribute('data-article-slug'),
+          link.getAttribute('data-article-collection')
+        );
       });
     });
 

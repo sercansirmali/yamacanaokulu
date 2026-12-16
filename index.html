@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&family=Nunito:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=37">
+  <link rel="stylesheet" href="css/style.css?v=39">
 </head>
 <body class="is-home">
 
@@ -231,101 +231,166 @@
 
   <!-- ============ DANIŞMANLIK ============ -->
   <section class="screen subpage counsel" id="counsel">
-    <header class="site-header">
-      <a class="logo" data-go="home" href="#"><span class="brand">Yamaç</span><span class="logo-sub">Danışmanlık</span></a>
-      <nav class="main-nav">
-        <a href="#hizmet">Hizmetler</a>
-        <a href="#uzman">Uzmanlar</a>
-        <a href="#deneyim">Deneyimler</a>
-        <a href="#randevu">İletişim</a>
-      </nav>
+    <header class="site-header c-header">
+      <a class="logo c-logo" data-go="home" href="#" aria-label="Yamaç Psikoloji">
+        <img class="c-logo-img" data-field="counsel.nav.logo" src="images/logo-counsel-placeholder.svg" alt="" width="44" height="44">
+        <span class="c-logo-text"><span class="brand">Yamaç</span><span class="logo-sub" data-field="counsel.nav.logoSub">Psikoloji</span></span>
+      </a>
+      <nav class="main-nav c-nav" data-render-links="counsel.nav.links"></nav>
       <div class="header-actions">
-        <a class="back-link" data-go="home" href="#">← Ana sayfa</a>
-        <a class="btn-light" href="#randevu">Görüşme talep et</a>
+        <a class="back-link c-back" data-go="home" href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>
+          <span data-field="counsel.nav.backLabel">Ana sayfa</span>
+        </a>
+        <a class="c-btn c-btn-solid c-btn-sm" href="#randevu" data-href-field="counsel.nav.ctaHref">
+          <span data-field="counsel.nav.ctaLabel">Randevu Al</span>
+          <svg class="c-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>
+        </a>
       </div>
     </header>
 
-    <section class="hero">
-      <span class="deco deco-blob"></span>
-      <span class="deco deco-ring"></span>
-      <div class="hero-grid">
-        <div>
-          <div class="kicker" data-field="counsel.hero.kicker"></div>
-          <h1 data-field="counsel.hero.title"></h1>
-          <p data-field="counsel.hero.text"></p>
-          <div class="hero-btns">
-            <a class="btn-light" href="#randevu">Görüşme talep et</a>
-            <a class="btn-ghost" href="#hizmet">Hizmetleri gör</a>
+    <!-- HERO -->
+    <section class="c-hero">
+      <div class="c-wrap c-hero-grid">
+        <div class="c-hero-copy">
+          <div class="c-kicker" data-field="counsel.hero.kicker"></div>
+          <h1 class="c-h1" data-field="counsel.hero.title"></h1>
+          <p class="c-lead" data-field="counsel.hero.text"></p>
+          <div class="c-btns">
+            <a class="c-btn c-btn-solid" href="#randevu" data-href-field="counsel.hero.primaryCta.href"><span data-field="counsel.hero.primaryCta.label"></span><svg class="c-ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="c-btn c-btn-outline" href="#hizmet" data-href-field="counsel.hero.secondaryCta.href"><span data-field="counsel.hero.secondaryCta.label"></span></a>
           </div>
+          <div class="c-features" data-render="counsel.hero.features" data-render-type="features"></div>
         </div>
-        <div class="hero-img-wrap" data-hero-img="counsel">
-          <div class="placeholder hero-img hero-img-placeholder"><span>görsel · görüşme odası</span></div>
+        <div class="c-hero-media">
+          <svg class="c-deco c-deco-strokes" viewBox="0 0 70 60" aria-hidden="true" fill="none" stroke="#2E6F8E" stroke-width="3" stroke-linecap="round"><path d="M8 52L24 30M22 56l22-28M38 58l24-22"/></svg>
+          <div class="c-blob" data-hero-img="counsel">
+            <div class="placeholder hero-img hero-img-placeholder"><span>görsel · çocuk &amp; destek</span></div>
+          </div>
+          <svg class="c-deco c-deco-heart" viewBox="0 0 48 44" aria-hidden="true" fill="none" stroke="#1C3F57" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 40C8 29 4 20 4 14 4 8 8.5 4 14 4c4 0 8 2.5 10 6 2-3.5 6-6 10-6 5.5 0 10 4 10 10 0 6-4 15-20 26z"/></svg>
         </div>
-      </div>
-      <div class="hero-stats" data-render-stats="counsel.hero.stats"></div>
-    </section>
-
-    <section class="section" id="hizmet">
-      <div class="wrap">
-        <div class="sec-head">
-          <div class="kicker" data-field="counsel.program.kicker"></div>
-          <h2 data-field="counsel.program.title"></h2>
-        </div>
-        <div class="grid-2" data-render="counsel.program.items" data-render-type="program"></div>
       </div>
     </section>
 
-    <section class="section tinted" id="uzman">
-      <div class="wrap">
-        <div class="sec-head">
-          <div class="kicker" data-field="counsel.team.kicker"></div>
-          <h2 data-field="counsel.team.title"></h2>
+    <!-- HİZMETLERİMİZ -->
+    <section class="c-section c-services" id="hizmet">
+      <div class="c-wrap c-services-grid">
+        <div class="c-services-copy">
+          <div class="c-kicker c-kicker-line" data-field="counsel.program.kicker"></div>
+          <h2 class="c-h2" data-field="counsel.program.title"></h2>
+          <p class="c-text" data-field="counsel.program.text"></p>
+          <a class="c-btn c-btn-solid c-btn-sm" href="#hizmet" data-href-field="counsel.program.cta.href"><span data-field="counsel.program.cta.label"></span><svg class="c-ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
-        <div class="grid-3" data-render="counsel.team.items" data-render-type="team"></div>
+        <div class="c-service-cards" data-render="counsel.program.items" data-render-type="program"></div>
       </div>
     </section>
 
-    <section class="section" id="deneyim">
-      <div class="wrap">
-        <div class="kicker" data-field="counsel.reviews.kicker"></div>
-        <div class="grid-2 reviews" data-render="counsel.reviews.items" data-render-type="reviews"></div>
+    <!-- NEDEN PSİKOLOJİK DESTEK -->
+    <section class="c-why">
+      <div class="c-wrap c-why-grid">
+        <div class="c-why-media">
+          <img class="c-why-img" data-field="counsel.why.image" data-alt-field="counsel.why.imageAlt" alt="" style="display:none">
+          <div class="placeholder hero-img-placeholder c-why-ph"><span>görsel · mutlu çocuk</span></div>
+        </div>
+        <div class="c-why-copy">
+          <div class="c-kicker c-kicker-line" data-field="counsel.why.kicker"></div>
+          <h2 class="c-h2" data-field="counsel.why.title"></h2>
+          <p class="c-text" data-field="counsel.why.text"></p>
+          <a class="c-btn c-btn-solid c-btn-sm" href="#hakkimizda" data-href-field="counsel.why.cta.href"><span data-field="counsel.why.cta.label"></span><svg class="c-ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <ul class="c-points" data-render="counsel.why.points" data-render-type="points"></ul>
       </div>
     </section>
 
-    <section class="section tinted" id="randevu">
-      <div class="wrap contact-grid">
-        <div>
-          <div class="kicker" data-field="counsel.contact.kicker"></div>
-          <h2 data-field="counsel.contact.title"></h2>
-          <p class="contact-lead" data-field="counsel.contact.lead"></p>
-          <ul class="contact-info" data-contact-list="counsel"></ul>
+    <!-- UZMANLIK ALANLARI / HAKKIMIZDA -->
+    <section class="c-section c-expertise" id="hakkimizda">
+      <div class="c-wrap">
+        <div class="c-expertise-grid">
+          <div class="c-expertise-copy">
+            <div class="c-kicker c-kicker-line" data-field="counsel.expertise.kicker"></div>
+            <h2 class="c-h2" data-field="counsel.expertise.title"></h2>
+            <p class="c-text" data-field="counsel.expertise.text"></p>
+            <a class="c-btn c-btn-solid c-btn-sm" href="#uzman" data-href-field="counsel.expertise.cta.href"><span data-field="counsel.expertise.cta.label"></span><svg class="c-ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div class="c-tiles" data-render="counsel.expertise.items" data-render-type="tiles"></div>
         </div>
-        <div class="form-card" data-form-card>
+        <div class="c-team" id="uzman">
+          <div class="c-kicker c-kicker-line" data-field="counsel.team.kicker"></div>
+          <h3 class="c-h3" data-field="counsel.team.title"></h3>
+          <div class="c-team-cards" data-render="counsel.team.items" data-render-type="team"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DANIŞAN YORUMLARI -->
+    <section class="c-section c-reviews" id="deneyim">
+      <div class="c-wrap c-reviews-grid">
+        <div class="c-reviews-copy">
+          <div class="c-kicker c-kicker-line" data-field="counsel.reviews.kicker"></div>
+          <h2 class="c-h2" data-field="counsel.reviews.title"></h2>
+          <p class="c-text" data-field="counsel.reviews.text"></p>
+          <a class="c-btn c-btn-solid c-btn-sm" href="#deneyim" data-href-field="counsel.reviews.cta.href"><span data-field="counsel.reviews.cta.label"></span><svg class="c-ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="k-slider c-slider" data-k-slider>
+          <div class="k-slider-viewport">
+            <div class="k-slider-track" data-render="counsel.reviews.items" data-render-type="reviews"></div>
+          </div>
+          <div class="k-slider-dots" role="tablist"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="c-section c-blog" id="blog" data-hide-empty="counsel.blog.items">
+      <div class="c-wrap">
+        <div class="c-blog-head">
+          <div class="c-kicker c-kicker-line" data-field="counsel.blog.kicker"></div>
+          <h2 class="c-h2" data-field="counsel.blog.title"></h2>
+          <p class="c-text" data-field="counsel.blog.text"></p>
+        </div>
+        <div class="c-blog-grid" data-render="counsel.blog.items" data-render-type="blog"></div>
+      </div>
+    </section>
+
+    <!-- RANDEVU -->
+    <section class="c-section c-contact" id="randevu">
+      <div class="c-wrap c-contact-grid">
+        <div class="c-contact-copy">
+          <div class="c-kicker c-kicker-line" data-field="counsel.contact.kicker"></div>
+          <h2 class="c-h2" data-field="counsel.contact.title"></h2>
+          <p class="c-text" data-field="counsel.contact.lead"></p>
+          <ul class="contact-info c-contact-info" data-contact-list="counsel"></ul>
+          <svg class="c-deco c-deco-steth" viewBox="0 0 150 90" aria-hidden="true" fill="none" stroke="#1C3F57" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 80c30 6 58-6 70-30 8-16 4-32-8-40"/><path d="M68 10c-10 0-14 8-14 14s4 12 12 12"/><circle cx="118" cy="62" r="10"/><path d="M96 64c-8 0-14-4-18-10"/><circle cx="118" cy="62" r="3.5"/></svg>
+        </div>
+        <div class="form-card c-form-card" data-form-card>
           <form class="contact-form" data-form="counsel">
             <div class="field-row">
-              <label>Adınız<input type="text" required placeholder="Ad Soyad"></label>
-              <label>Telefon<input type="tel" required placeholder="05__ ___ __ __"></label>
+              <label><span data-field="counsel.contact.form.nameLabel">Adınız</span><input type="text" required data-placeholder-field="counsel.contact.form.namePlaceholder" placeholder="Ad Soyad"></label>
+              <label><span data-field="counsel.contact.form.phoneLabel">Telefon</span><input type="tel" required data-placeholder-field="counsel.contact.form.phonePlaceholder" placeholder="05__ ___ __ __"></label>
             </div>
-            <label>Görüşme türü
-              <select><option>Bireysel terapi</option><option>Çocuk &amp; ergen</option><option>Aile &amp; çift</option><option>Online görüşme</option></select>
+            <label><span data-field="counsel.contact.form.typeLabel">Danışmanlık Türü</span>
+              <select required data-options-field="counsel.contact.form.typeOptions" data-options-placeholder-field="counsel.contact.form.typePlaceholder"><option value="" disabled selected>Seçiniz</option><option>Çocuk &amp; Ergen</option></select>
             </label>
-            <label>Mesajınız (opsiyonel)<textarea rows="3" placeholder="Paylaşmak istediğiniz bir şey varsa yazabilirsiniz"></textarea></label>
-            <button type="submit" class="btn-solid">Görüşme talep et</button>
+            <label><span data-field="counsel.contact.form.messageLabel">Mesajınız</span><textarea rows="3" data-placeholder-field="counsel.contact.form.messagePlaceholder" placeholder="Kısa bir mesaj yazabilirsiniz..."></textarea></label>
+            <button type="submit" class="c-btn c-btn-solid c-btn-block"><svg class="c-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span data-field="counsel.contact.form.submit">Randevu Talep Et</span></button>
           </form>
           <div class="form-success">
             <span class="check">✓</span>
-            <h3>Talebiniz alındı</h3>
-            <p>En kısa sürede, gizlilik içinde sizinle iletişime geçeceğiz. Kendinize iyi bakın.</p>
+            <h3 data-field="counsel.contact.form.successTitle">Talebiniz alındı</h3>
+            <p data-field="counsel.contact.form.successText">En kısa sürede, gizlilik içinde sizinle iletişime geçeceğiz. Kendinize iyi bakın.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <footer class="site-footer counsel-footer">
-      <div class="wrap footer-row">
-        <div><span class="brand brand-light">Yamaç</span><div class="footer-sub">Anaokulu &amp; Psikolojik Danışmanlık</div></div>
-        <div class="footer-links"><a data-go="home" href="#">Ana sayfa</a><a data-go="kids" href="#">Anaokulu</a></div>
-        <div class="footer-copy">© 2026 Yamaç</div>
+    <footer class="c-footer">
+      <div class="c-wrap c-footer-row">
+        <div class="c-footer-brand"><span class="brand brand-light">Yamaç</span><span class="c-footer-sub" data-field="counsel.footer.sub">Psikoloji</span></div>
+        <nav class="c-footer-links" data-render-links="counsel.footer.links"></nav>
+        <div class="c-footer-copy">
+          <span data-field="counsel.footer.copy">© 2026 Yamaç Psikoloji</span>
+          <svg viewBox="0 0 48 44" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 40C8 29 4 20 4 14 4 8 8.5 4 14 4c4 0 8 2.5 10 6 2-3.5 6-6 10-6 5.5 0 10 4 10 10 0 6-4 15-20 26z"/></svg>
+        </div>
       </div>
     </footer>
   </section>
@@ -366,7 +431,7 @@
     </div>
   </div>
 
-  <script src="js/render.js?v=27"></script>
-  <script src="js/app.js?v=30"></script>
+  <script src="js/render.js?v=28"></script>
+  <script src="js/app.js?v=31"></script>
 </body>
 </html>

@@ -1190,3 +1190,266 @@ body.has-modal { overflow: hidden; }
   .k-modal-dialog { max-height: 92vh; border-radius: 24px; }
   .k-modal-scroll { padding: 32px 22px 26px; }
 }
+/* ============================================================
+   PSİKOLOJİ (danışmanlık) — yeni tasarım (lacivert / açık mavi)
+   Yalnızca #counsel ve counsel makale sayfası; anaokulu etkilenmez.
+   ============================================================ */
+#counsel, #article.counsel {
+  --c-navy: #1C3F57;
+  --c-navy-2: #17394D;
+  --c-accent: #2E6F8E;
+  --c-sky: #E3F1FB;
+  --c-sky-2: #EEF6FC;
+  --c-bg: #F7FBFE;
+  --c-soft: #5B6B78;
+  font-family: 'Nunito', 'Poppins', system-ui, sans-serif;
+}
+#counsel { color: var(--c-navy); background: var(--c-bg); }
+#counsel h1, #counsel h2, #counsel h3 { font-family: 'Poppins', 'Nunito', system-ui, sans-serif; }
+#counsel section[id] { scroll-margin-top: 74px; }
+#counsel .c-wrap { max-width: var(--maxw); margin: 0 auto; }
+#counsel svg { display: block; }
+
+/* ---- Header ---- */
+#counsel .site-header, #article.counsel .site-header {
+  background: rgba(227, 241, 251, .94);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  color: var(--c-navy); padding: 12px 6vw;
+}
+#counsel .c-logo { align-items: center; gap: 10px; }
+#counsel .c-logo-img { width: 44px; height: 44px; flex: 0 0 auto; display: block; }
+#counsel .c-logo-text { display: flex; flex-direction: column; line-height: 1; }
+#counsel .c-logo .brand, #article.counsel .logo .brand { font-size: 24px; font-weight: 800; color: var(--c-navy); letter-spacing: -.01em; }
+#counsel .c-logo .logo-sub, #article.counsel .logo-sub { font-size: 13px; font-weight: 700; color: var(--c-accent); opacity: 1; margin-top: 2px; }
+#counsel .c-nav { gap: 30px; font-size: 13px; font-weight: 700; }
+#counsel .c-nav a { color: var(--c-navy); opacity: .9; }
+#counsel .c-nav a:hover { color: var(--c-accent); opacity: 1; }
+#counsel .c-back, #article.counsel .back-link {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: var(--c-navy); opacity: 1;
+}
+#counsel .c-back svg { width: 16px; height: 16px; }
+#counsel .header-actions { gap: 18px; }
+
+/* ---- Butonlar ---- */
+#counsel .c-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  font-family: 'Nunito', system-ui, sans-serif; font-weight: 800; font-size: 13px; line-height: 1;
+  padding: 14px 24px; border-radius: 999px; border: 2px solid transparent; text-decoration: none; cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+#counsel .c-btn:hover { transform: translateY(-1px); }
+#counsel .c-btn-solid { background: var(--c-navy); color: #fff; box-shadow: 0 10px 20px -12px rgba(28, 63, 87, .9); }
+#counsel .c-btn-solid:hover { background: var(--c-navy-2); }
+#counsel .c-btn-outline { background: rgba(255, 255, 255, .7); color: var(--c-navy); border-color: var(--c-navy); }
+#counsel .c-btn-outline:hover { background: #fff; }
+#counsel .c-btn-sm { padding: 11px 20px; font-size: 12px; }
+#counsel .c-btn-block { width: 100%; padding: 16px; font-size: 14px; border-radius: 12px; }
+#counsel .c-ar { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+#counsel .c-ic { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---- Ortak tipografi ---- */
+#counsel .c-kicker { font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 14px; color: var(--c-navy); }
+#counsel .c-kicker-line { display: flex; align-items: center; gap: 12px; }
+#counsel .c-kicker-line::after { content: ""; width: 34px; height: 2px; background: var(--c-navy); border-radius: 2px; }
+#counsel .c-h1 { font-size: clamp(32px, 3.8vw, 46px); font-weight: 700; line-height: 1.12; letter-spacing: -.015em; margin: 0 0 16px; color: var(--c-navy); max-width: 14ch; }
+#counsel .c-h2 { font-size: clamp(24px, 2.7vw, 32px); font-weight: 700; line-height: 1.18; letter-spacing: -.01em; margin: 0 0 14px; color: var(--c-navy); }
+#counsel .c-h3 { font-size: 22px; font-weight: 700; margin: 0 0 18px; color: var(--c-navy); }
+#counsel .c-text { font-size: 14px; line-height: 1.65; color: var(--c-soft); margin: 0 0 22px; max-width: 46ch; font-weight: 600; }
+#counsel .c-section { padding: 36px 6vw; position: relative; }
+
+/* ---- Hero ---- */
+#counsel .c-hero {
+  background: linear-gradient(180deg, #DCEEFA 0%, #EAF4FC 100%);
+  padding: 44px 6vw 56px; border-radius: 0 0 48px 48px; position: relative; overflow: hidden;
+}
+#counsel .c-hero-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 40px; align-items: center; }
+#counsel .c-hero .c-kicker { color: var(--c-accent); }
+#counsel .c-lead { font-size: 14px; line-height: 1.65; color: var(--c-soft); font-weight: 600; margin: 0 0 24px; max-width: 44ch; opacity: 1; }
+#counsel .c-btns { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
+#counsel .c-features { display: flex; gap: 14px; flex-wrap: wrap; }
+#counsel .c-feature { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0 16px; font-size: 11px; font-weight: 800; text-align: center; color: var(--c-navy); }
+#counsel .c-feature + .c-feature { border-left: 1px solid rgba(28, 63, 87, .2); }
+#counsel .c-feature:first-child { padding-left: 0; }
+#counsel .c-feature-ic { width: 28px; height: 28px; color: var(--c-accent); }
+#counsel .c-feature-ic svg { width: 100%; height: 100%; }
+
+#counsel .c-hero-media { position: relative; }
+#counsel .c-deco { position: absolute; pointer-events: none; }
+#counsel .c-deco-strokes { width: 62px; left: 8%; top: -20px; z-index: 3; }
+#counsel .c-deco-heart { width: 44px; right: -6px; bottom: 18px; z-index: 3; transform: rotate(10deg); }
+#counsel .c-blob { position: relative; width: 100%; }
+#counsel .c-blob .hero-slider,
+#counsel .c-blob .hero-slider-viewport,
+#counsel .c-blob .hero-slide .hero-img,
+#counsel .c-blob .hero-img-placeholder { border-radius: 58% 42% 40% 60% / 50% 46% 54% 50%; }
+#counsel .c-blob .hero-slider { box-shadow: 0 24px 44px -26px rgba(28, 63, 87, .6); }
+#counsel .c-blob .hero-slider-viewport { aspect-ratio: 11 / 9; background: #CFE6F6; }
+#counsel .c-blob .hero-img-placeholder { aspect-ratio: 11 / 9; width: 100%; height: auto; color: var(--c-accent); background: rgba(255, 255, 255, .55); border-color: rgba(46, 111, 142, .35); }
+#counsel .c-blob .hero-slider-btn { display: none; }
+#counsel .c-blob .hero-slider-dots { bottom: 18px; }
+
+/* ---- Hizmetler ---- */
+#counsel .c-services { background: var(--c-bg); padding-top: 52px; }
+#counsel .c-services-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 36px; align-items: center; }
+#counsel .c-service-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+#counsel .c-service { border-radius: 18px; padding: 18px; display: flex; align-items: center; gap: 14px; --c: #2E6F8E; }
+#counsel .c-service--blue { background: #DDEFFB; --c: #2E7FB8; }
+#counsel .c-service--green { background: #DDF2E8; --c: #3E9C73; }
+#counsel .c-service--peach { background: #FDE7DA; --c: #E37B4B; }
+#counsel .c-service--lavender { background: #E7E6FA; --c: #6C63C7; }
+#counsel .c-service-ic { width: 46px; height: 46px; border-radius: 50%; background: #fff; color: var(--c); display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+#counsel .c-service-ic svg { width: 26px; height: 26px; }
+#counsel .c-service h3 { font-size: 15px; font-weight: 700; margin: 0 0 3px; color: var(--c-navy); }
+#counsel .c-service h3 a { color: inherit; text-decoration: none; }
+#counsel .c-service h3 a:hover { color: var(--c); text-decoration: none; }
+#counsel .c-service p { font-size: 12px; font-weight: 600; line-height: 1.45; color: var(--c-soft); margin: 0; }
+
+/* ---- Neden psikolojik destek ---- */
+#counsel .c-why { background: var(--c-sky-2); margin: 10px 3vw; padding: 34px 3vw; border-radius: 40px; }
+#counsel .c-why-grid { display: grid; grid-template-columns: .95fr 1fr .85fr; gap: 34px; align-items: center; }
+#counsel .c-why-img, #counsel .c-why-ph { width: 100%; aspect-ratio: 1 / .85; object-fit: cover; border-radius: 52% 48% 46% 54% / 54% 46% 54% 46%; }
+#counsel .c-why-img { display: block; box-shadow: 0 18px 36px -24px rgba(28, 63, 87, .6); }
+#counsel .c-why-ph { color: var(--c-accent); background: rgba(255, 255, 255, .6); border-color: rgba(46, 111, 142, .35); }
+#counsel .c-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+#counsel .c-points li { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; color: var(--c-navy); }
+#counsel .c-check { width: 20px; height: 20px; border-radius: 50%; background: var(--c-accent); color: #fff; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+#counsel .c-check svg { width: 12px; height: 12px; stroke-width: 3; }
+
+/* ---- Uzmanlık alanları / hakkımızda ---- */
+#counsel .c-expertise { background: var(--c-bg); }
+#counsel .c-expertise-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 36px; align-items: center; }
+#counsel .c-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+#counsel .c-tile { background: #fff; border-radius: 18px; padding: 22px 10px 18px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; font-size: 12px; font-weight: 800; color: var(--c-navy); box-shadow: 0 14px 30px -24px rgba(28, 63, 87, .6); }
+#counsel .c-tile-ic { width: 52px; height: 52px; border-radius: 16px; display: inline-flex; align-items: center; justify-content: center; }
+#counsel .c-tile-ic svg { width: 28px; height: 28px; }
+#counsel .c-tile--0 .c-tile-ic { background: #DDEFFB; color: #2E7FB8; }
+#counsel .c-tile--1 .c-tile-ic { background: #FFF0D6; color: #E39A1F; }
+#counsel .c-tile--2 .c-tile-ic { background: #DDF2E8; color: #3E9C73; }
+#counsel .c-tile--3 .c-tile-ic { background: #FDE7DA; color: #E37B4B; }
+#counsel .c-team { margin-top: 40px; }
+#counsel .c-team-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+#counsel .c-member { background: #fff; border-radius: 20px; padding: 16px 18px; display: flex; align-items: center; gap: 14px; box-shadow: 0 14px 30px -24px rgba(28, 63, 87, .6); }
+#counsel .c-avatar { width: 54px; height: 54px; border-radius: 50%; flex: 0 0 auto; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; background: #CFE6F6; color: var(--c-navy); font-weight: 800; font-size: 18px; }
+#counsel .c-avatar.has-img { background: none; }
+#counsel .c-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#counsel .c-avatar-sm { width: 36px; height: 36px; font-size: 13px; }
+#counsel .c-member h3 { font-size: 14px; font-weight: 700; margin: 0 0 2px; }
+#counsel .c-role { font-size: 12px; font-weight: 800; color: var(--c-accent); }
+#counsel .c-tag { font-size: 11px; font-weight: 700; color: var(--c-soft); }
+
+/* ---- Yorumlar (slayt yapısı anaokulu ile ortak sınıfları kullanır) ---- */
+#counsel .c-reviews { background: var(--c-sky-2); margin: 0 3vw; border-radius: 36px; padding: 40px 3vw; }
+#counsel .c-reviews-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 36px; align-items: center; }
+#counsel .k-slider { min-width: 0; }
+#counsel .k-slider-viewport { overflow: hidden; padding: 10px; margin: -10px; }
+#counsel .k-slider-track { display: flex; gap: 16px; transition: transform .55s ease; }
+#counsel .c-review {
+  flex: 0 0 calc((100% - 16px) / 2); margin: 0; background: #fff; border-radius: 18px; padding: 22px;
+  box-shadow: 0 14px 30px -24px rgba(28, 63, 87, .6); display: flex; flex-direction: column;
+}
+#counsel .c-review-q { width: 22px; height: 22px; color: var(--c-accent); margin-bottom: 8px; }
+#counsel .c-review-q svg { width: 100%; height: 100%; }
+#counsel .c-review p { font-family: 'Nunito', system-ui, sans-serif; font-weight: 600; font-size: 13px; line-height: 1.6; color: var(--c-navy); margin: 0 0 18px; letter-spacing: 0; flex: 1; }
+#counsel .c-review footer { display: flex; align-items: center; gap: 10px; }
+#counsel .c-review .k-review-who { display: flex; flex-direction: column; line-height: 1.25; }
+#counsel .c-review .k-review-who strong { font-size: 12px; font-weight: 800; }
+#counsel .c-review .k-review-who span { font-size: 11px; font-weight: 700; color: var(--c-soft); }
+#counsel .c-stars { margin-left: auto; display: inline-flex; gap: 2px; color: #F5A623; }
+#counsel .c-stars span { width: 14px; height: 14px; display: block; }
+#counsel .c-stars svg { width: 100%; height: 100%; }
+#counsel .k-slider-dots { display: flex; justify-content: center; gap: 8px; margin-top: 18px; }
+#counsel .k-slider-dots[hidden] { display: none; }
+#counsel .k-dot { width: 7px; height: 7px; border-radius: 50%; border: 0; padding: 0; background: #B9D6EA; cursor: pointer; transition: background .2s, transform .2s; }
+#counsel .k-dot.is-active { background: var(--c-navy); transform: scale(1.25); }
+
+/* ---- Blog ---- */
+#counsel .c-blog { background: var(--c-bg); padding-top: 56px; }
+#counsel .c-blog[hidden] { display: none; }
+#counsel .c-blog-head { margin-bottom: 24px; }
+#counsel .c-blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+#counsel .c-post { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 14px 30px -24px rgba(28, 63, 87, .6); display: flex; flex-direction: column; }
+#counsel .c-post-cover { display: block; aspect-ratio: 16 / 10; background: linear-gradient(135deg, #DCEEFA, #CFE6F6); overflow: hidden; }
+#counsel .c-post-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#counsel .c-post-ph { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: rgba(46, 111, 142, .55); }
+#counsel .c-post-ph svg { width: 44px; height: 44px; }
+#counsel .c-post-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+#counsel .c-post h3 { font-size: 16px; font-weight: 700; line-height: 1.3; margin: 0 0 8px; }
+#counsel .c-post h3 a { color: var(--c-navy); text-decoration: none; }
+#counsel .c-post h3 a:hover { color: var(--c-accent); }
+#counsel .c-post p { font-size: 12.5px; font-weight: 600; line-height: 1.55; color: var(--c-soft); margin: 0 0 14px; flex: 1; }
+#counsel .c-post-more { font-size: 12px; font-weight: 800; color: var(--c-accent); text-decoration: none; cursor: pointer; }
+#counsel .c-post-more:hover { text-decoration: underline; }
+
+/* ---- Randevu ---- */
+#counsel .c-contact { background: var(--c-bg); padding-top: 48px; padding-bottom: 56px; }
+#counsel .c-contact-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 40px; align-items: center; }
+#counsel .c-contact-copy { position: relative; min-height: 280px; }
+#counsel .c-contact-info { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; line-height: 1.4; font-size: 13px; font-weight: 700; color: var(--c-navy); }
+#counsel .c-contact-info li { display: flex; align-items: center; gap: 10px; }
+#counsel .c-ci { width: 18px; height: 18px; color: var(--c-accent); flex: 0 0 auto; }
+#counsel .c-ci svg { width: 100%; height: 100%; }
+#counsel .c-deco-steth { width: 150px; right: 4%; bottom: -8px; opacity: .85; }
+#counsel .form-card { background: #fff; border-radius: 22px; padding: 28px; box-shadow: 0 24px 50px -30px rgba(28, 63, 87, .55); }
+#counsel .contact-form label { font-size: 11px; font-weight: 800; color: var(--c-navy); margin-bottom: 14px; }
+#counsel .contact-form input, #counsel .contact-form select, #counsel .contact-form textarea {
+  margin-top: 6px; padding: 12px 14px; border: 1.5px solid #D6E6F2; border-radius: 10px; background: #F7FBFE;
+  font-size: 12.5px; font-weight: 600; font-family: 'Nunito', system-ui, sans-serif; color: var(--c-navy);
+}
+#counsel .contact-form input::placeholder, #counsel .contact-form textarea::placeholder { color: #9DB1C0; }
+#counsel .contact-form :focus { border-color: var(--c-accent); background: #fff; }
+#counsel .form-success .check { background: var(--c-navy); }
+#counsel .form-success h3 { font-family: 'Poppins', system-ui, sans-serif; }
+
+/* ---- Footer ---- */
+#counsel .c-footer { background: var(--c-navy-2); color: #D3E3EE; padding: 30px 6vw; }
+#counsel .c-footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+#counsel .c-footer-brand { display: flex; flex-direction: column; line-height: 1.1; }
+#counsel .c-footer-brand .brand-light { font-size: 24px; font-weight: 800; color: #fff; }
+#counsel .c-footer-sub { font-size: 14px; font-weight: 700; color: #fff; }
+#counsel .c-footer-links { display: flex; gap: 28px; font-size: 12px; font-weight: 700; flex-wrap: wrap; }
+#counsel .c-footer-links a { color: #D3E3EE; text-decoration: none; }
+#counsel .c-footer-links a:hover { color: #fff; }
+#counsel .c-footer-copy { display: flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 600; opacity: .9; }
+#counsel .c-footer-copy svg { width: 28px; height: 26px; }
+
+/* ---- Psikoloji makale sayfası uyumu ---- */
+#article.counsel .article-page { font-family: 'Nunito', 'Poppins', system-ui, sans-serif; background: #F7FBFE; }
+#article.counsel .article-page .kicker { color: #2E6F8E; }
+#article.counsel .article-page h1 { font-family: 'Poppins', system-ui, sans-serif; font-weight: 700; color: #1C3F57; }
+
+/* ---- Psikoloji responsive ---- */
+@media (max-width: 900px) {
+  #counsel .c-why-grid { grid-template-columns: 1fr 1fr; }
+  #counsel .c-points { grid-column: 1 / -1; }
+  #counsel .c-tiles { grid-template-columns: repeat(2, 1fr); }
+  #counsel .c-team-cards { grid-template-columns: 1fr 1fr; }
+  #counsel .c-blog-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 860px) {
+  #counsel .c-hero-grid, #counsel .c-services-grid, #counsel .c-why-grid, #counsel .c-expertise-grid,
+  #counsel .c-reviews-grid, #counsel .c-contact-grid { grid-template-columns: 1fr; gap: 28px; }
+  #counsel .c-hero { padding: 28px 6vw 44px; border-radius: 0 0 32px 32px; }
+  #counsel .c-deco-strokes { left: 2%; top: -14px; width: 48px; }
+  #counsel .c-service-cards { grid-template-columns: 1fr 1fr; }
+  #counsel .c-why, #counsel .c-reviews { margin-left: 3vw; margin-right: 3vw; padding: 28px 5vw; }
+  #counsel .c-review { flex-basis: 100%; }
+  #counsel .c-team-cards, #counsel .c-blog-grid { grid-template-columns: 1fr; }
+  #counsel .c-contact-copy { min-height: 0; padding-bottom: 90px; }
+  #counsel .c-footer-row { flex-direction: column; text-align: center; }
+  #counsel .c-back span { display: none; }
+  #counsel .site-header { padding: 10px 5vw; }
+  #counsel .header-actions { gap: 12px; }
+  #counsel .hero-img { aspect-ratio: auto; }
+}
+@media (max-width: 520px) {
+  #counsel .c-service-cards { grid-template-columns: 1fr; }
+  #counsel .c-tiles { grid-template-columns: 1fr 1fr; }
+  #counsel .field-row { grid-template-columns: 1fr; gap: 0; }
+  #counsel .c-why-grid { grid-template-columns: 1fr; }
+}
+/* Yer tutucu metinleri ortalı kalsın (.hero-img display:block kuralını ezer) */
+#counsel .c-blob .hero-img-placeholder, #kids .k-blob .hero-img-placeholder { display: flex; align-items: center; justify-content: center; }#counsel .c-review footer { flex-wrap: wrap; row-gap: 8px; }
+#counsel .c-review .k-review-who strong { white-space: nowrap; }@media (max-width: 520px) {
+  #counsel .c-features { flex-wrap: nowrap; gap: 0; }
+  #counsel .c-feature { padding: 0 10px; font-size: 10.5px; }
+}
