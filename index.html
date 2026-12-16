@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&family=Nunito:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=35">
+  <link rel="stylesheet" href="css/style.css?v=37">
 </head>
 <body class="is-home">
 
@@ -79,12 +79,7 @@
   <section class="screen subpage kids" id="kids">
     <header class="site-header k-header">
       <a class="logo k-logo" data-go="home" href="#" aria-label="Yamaç Anaokulu">
-        <svg class="k-logo-sun" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke-linecap="round">
-          <circle cx="20" cy="20" r="7.5" stroke="#F7A21B" stroke-width="3"/>
-          <g stroke="#F15A24" stroke-width="3">
-            <path d="M20 3v5M20 32v5M3 20h5M32 20h5M8 8l3.5 3.5M28.5 28.5L32 32M8 32l3.5-3.5M28.5 11.5L32 8"/>
-          </g>
-        </svg>
+        <img class="k-logo-img" data-field="kids.nav.logo" src="images/logo-kids-placeholder.svg" alt="" width="44" height="44">
         <span class="k-logo-text"><span class="brand">Yamaç</span><span class="logo-sub" data-field="kids.nav.logoSub">Anaokulu</span></span>
       </a>
       <nav class="main-nav k-nav" data-render-links="kids.nav.links"></nav>
@@ -128,7 +123,7 @@
           <div class="k-kicker k-kicker-pill" data-field="kids.program.kicker"></div>
           <h2 class="k-h2" data-field="kids.program.title"></h2>
           <p class="k-text" data-field="kids.program.text"></p>
-          <a class="k-btn k-btn-solid k-btn-sm" href="#nasil" data-href-field="kids.program.cta.href"><span data-field="kids.program.cta.label"></span><svg class="k-ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="k-btn k-btn-solid k-btn-sm" href="#nasil" data-href-field="kids.program.cta.href" data-popup-field="kids.program.cta.popup"><span data-field="kids.program.cta.label"></span><svg class="k-ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
         <div class="k-why-cards" data-render="kids.program.items" data-render-type="program"></div>
       </div>
@@ -355,7 +350,23 @@
     </article>
   </section>
 
-  <script src="js/render.js?v=26"></script>
-  <script src="js/app.js?v=29"></script>
+  <!-- ============ POPUP (anaokulu bilgi yazıları) ============ -->
+  <div class="k-modal" id="k-modal" hidden>
+    <div class="k-modal-backdrop" data-popup-close></div>
+    <div class="k-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="k-modal-title" tabindex="-1">
+      <button type="button" class="k-modal-close" data-popup-close aria-label="Kapat">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="k-modal-scroll">
+        <div class="k-modal-kicker" data-popup-kicker></div>
+        <h2 class="k-modal-title" id="k-modal-title" data-popup-title></h2>
+        <div class="k-modal-body" data-popup-body></div>
+        <div class="k-modal-author" data-popup-author></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/render.js?v=27"></script>
+  <script src="js/app.js?v=30"></script>
 </body>
 </html>

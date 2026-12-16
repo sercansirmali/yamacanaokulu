@@ -89,6 +89,10 @@
       var v = getByPath(data, el.getAttribute('data-href-field'));
       if (v) el.setAttribute('href', v);
     });
+    document.querySelectorAll('[data-popup-field]').forEach(function (el) {
+      var v = getByPath(data, el.getAttribute('data-popup-field'));
+      if (v) el.setAttribute('data-popup', v);
+    });
     document.querySelectorAll('[data-placeholder-field]').forEach(function (el) {
       var v = getByPath(data, el.getAttribute('data-placeholder-field'));
       if (v) el.setAttribute('placeholder', v);
@@ -231,13 +235,17 @@
         var kAvatar = item.avatar
           ? '<img src="' + item.avatar + '" alt="' + item.name + '">'
           : initials(item.name);
+        var clickable = item.popup
+          ? ' is-clickable" role="button" tabindex="0" data-popup="' + escapeHtml(item.popup) + '" aria-haspopup="dialog'
+          : '';
         return (
-          '<article class="k-member">' +
+          '<article class="k-member' + clickable + '">' +
             '<span class="k-avatar' + (item.avatar ? ' has-img' : '') + '">' + kAvatar + '</span>' +
             '<div class="k-member-txt">' +
               '<h3>' + item.name + '</h3>' +
               '<div class="k-role">' + item.role + '</div>' +
               '<div class="k-tag">' + item.tag + '</div>' +
+              (item.popup ? '<span class="k-member-more">Yazısını oku \u2192</span>' : '') +
             '</div>' +
           '</article>'
         );

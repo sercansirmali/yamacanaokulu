@@ -16,6 +16,7 @@
 
   /** Belirtilen ekranı göster, diğerlerini gizle, en üste kaydır. */
   function showScreen(name) {
+    closePopup();
     screens.forEach(function (s) {
       s.classList.toggle('is-active', s.id === name);
     });
@@ -184,6 +185,83 @@
     document.querySelectorAll('[data-k-slider]').forEach(initReviewSlider);
   }
 
+  /* ---- Anaokulu bilgi popup'ı (içerik: data/content.json -> kids.popups) ---- */
+  var popupOpener = null;
+
+  function esc(s) {
+    return String(s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function openPopup(key, opener) {
+    var data = window.YamacContent;
+    var popup = data && data.kids && data.kids.popups && data.kids.popups[key];
+    var modal = document.getElementById('k-modal');
+    if (!popup || !modal) return;
+
+    modal.querySelector('[data-popup-kicker]').textContent = popup.kicker || '';
+    modal.querySelector('[data-popup-title]').textContent = popup.title || '';
+
+    var html = '';
+    if (popup.lead) html += '<p class="k-modal-lead">' + esc(popup.lead) + '</p>';
+    (popup.sections || []).forEach(function (section) {
+      if (section.heading) html += '<h3>' + esc(section.heading) + '</h3>';
+      (section.paragraphs || []).forEach(function (para) {
+        html += '<p>' + esc(para) + '</p>';
+      });
+    });
+    modal.querySelector('[data-popup-body]').innerHTML = html;
+
+    var author = modal.querySelector('[data-popup-author]');
+    if (popup.author && popup.author.name) {
+      author.innerHTML = '<strong>' + esc(popup.author.name) + '</strong>' +
+        (popup.author.role ? '<span>' + esc(popup.author.role) + '</span>' : '');
+      author.hidden = false;
+    } else {
+      author.innerHTML = '';
+      author.hidden = true;
+    }
+
+    popupOpener = opener || null;
+    modal.hidden = false;
+    document.body.classList.add('has-modal');
+    modal.querySelector('.k-modal-scroll').scrollTop = 0;
+    modal.querySelector('.k-modal-dialog').focus();
+  }
+
+  function closePopup() {
+    var modal = document.getElementById('k-modal');
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove('has-modal');
+    if (popupOpener && popupOpener.focus) popupOpener.focus();
+    popupOpener = null;
+  }
+
+  function bindPopups() {
+    document.querySelectorAll('[data-popup]').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.preventDefault();
+        openPopup(el.getAttribute('data-popup'), el);
+      });
+      el.addEventListener('keydown', function (e) {
+        if ((e.key === 'Enter' || e.key === ' ') && el.getAttribute('role') === 'button') {
+          e.preventDefault();
+          openPopup(el.getAttribute('data-popup'), el);
+        }
+      });
+    });
+    document.querySelectorAll('[data-popup-close]').forEach(function (el) {
+      el.addEventListener('click', closePopup);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closePopup();
+    });
+  }
+
   function findArticle(section, slug) {
     var data = window.YamacContent;
     if (!data || !data[section] || !data[section].program) return null;
@@ -292,6 +370,7 @@
     bindSunRayHover();
     bindHeroSliders();
     bindReviewSliders();
+    bindPopups();
     bindArticles();
     bindHomeScrollHint();
     inlineHomeSunSvg();

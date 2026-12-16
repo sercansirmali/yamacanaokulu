@@ -21,6 +21,7 @@
     },
     "kids": {
         "nav": {
+            "logo": "images/logo-kids-placeholder.svg",
             "logoSub": "Anaokulu",
             "links": [
                 {
@@ -90,7 +91,8 @@
             "text": "Çünkü okul öncesi eğitim, çocuğun gelişiminde en önemli dönemi oluşturur. Zihinsel, duygusal ve sosyal becerilerin temelleri bu yıllarda atılır.",
             "cta": {
                 "label": "Daha Fazla Bilgi",
-                "href": "#nasil"
+                "href": "#nasil",
+                "popup": "whyInfo"
             },
             "items": [
                 {
@@ -174,7 +176,8 @@
                     "name": "Talip Çabuk",
                     "role": "Klinik Psk.",
                     "tag": "Çocuk Gelişimi Uzmanı",
-                    "avatar": ""
+                    "avatar": "",
+                    "popup": "whyInfo"
                 },
                 {
                     "name": "Sude Çevik",
@@ -251,6 +254,42 @@
                 }
             ],
             "copy": "© 2026 Yamaç Anaokulu"
+        },
+        "popups": {
+            "whyInfo": {
+                "kicker": "EĞİTİMİN ÖNEMİ",
+                "title": "Neden Anaokulu?",
+                "lead": "Okul öncesi eğitim çok gerekli:",
+                "sections": [
+                    {
+                        "heading": "",
+                        "paragraphs": [
+                            "Çünkü çocuğun en hızlı geliştiği yıllar",
+                            "Zihnin gelişiminin %80'i bu yıllarda gerçekleşiyor. Kişiliğinin temelleri bu yıllarda atılıyor.",
+                            "Çocuğun ailenin dışında bir ortama girmesi, yaşına uygun çevre, zengin uyaranlar, gelişimsel gereksinimlerine uygun eğitim ve en yararlısı yaşıtlarıyla birlikte olma şansı.",
+                            "Çünkü çocuk, birey olmayı, eşitler arası iletişimi, paylaşmayı, yarışmayı, hakkını savunmayı, sorun çözmeyi ve yaşamını düzenleyecek sosyal-ahlaki yargıları yaşıt ilişkilerinde kazanır.",
+                            "Çocukların zihin ve beden gelişimindeki sorunların erken fark edilmesi, gecikmeden erken önlemlerin alınması için yaşıtlarının arasında ve uzmanların gözetiminde olması gerekir.",
+                            "Milli Eğitim Bakanlığının ‘7 Çok Geç’ kampanyası çok yerindedir. Aslında 6 da geçtir. Okul öncesi eğitime başlangıç için 5 iyi olabilir, daha iyisi 4 yaştır. Hatta, anne babalar yeterince zaman ve enerji ayıramıyorsa 3 yaş erken değildir.",
+                            "Okul öncesinde kazanılanlar çocuğun aklının ve kişiliğinin temelleridir. Onun için, ‘yedisinde neyse yetmişinde de odur.’ Çocuğunuzun aklının ve kişiliğinin temellerini günlük telaşların arasında ıskalamayı ya da bir bakıcının sadece ‘anaç’ ellerine bırakmayı göze alabilir misiniz?"
+                        ]
+                    },
+                    {
+                        "heading": "Nasıl Bir Anaokulu?",
+                        "paragraphs": [
+                            "Çocukların akranlarıyla birlikte olduğu ortamlar olarak anaokullarında, evde olmayan farklı bir sosyal evren vardır. Bu evrende eşitler arası ilişkiler vardır. Yarışma, işbirliği, dostluklar ve tehditler vardır. Çocuk rekabeti, ekip çalışmasını, dostluk kurmayı, tehditlerle baş etmeyi sadece orada öğrenebilir. Ayrıca, çocukların yetenekleri ortaya çıkarmaya ve geliştirmeye yönelik programlı bir eğitim ve etkinlikler vardır.",
+                            "Bu fırsatların hepsini, aynı oranda, her anaokulu sağlayabilir mi? Elbette her anaokulu değil. Yani anne-babaların araştırma ve seçme sorumluluğu var. Çocuğu için tercihler ve kararlar anne babalığın bir parçası. Pek, nasıl bir seçim yapmalı, neye göre karar vermeli?",
+                            "Son yıllarda beyin-davranış ilişkisi daha çok anlaşılır oldu ve ortaya çıktı ki, 0-2 yaş arasında, beyin hücrelerinin arasında irtibat kurma (sinaps) hızı çok yüksek orandayken, 2 yaştan sonra bu hız yarıya iniyor. Çocuğun duyu ve yeteneklerinin gelişim hızı artarken, beyin işlevindeki bu yavaşlama neden olabilir dersiniz. Kesin bir açıklama değil ama, bakıcı veya eğiticilerinin “dur... cıs... yapma...” eksenindeki yaklaşımlarıyla ilişkili olması mümkün.",
+                            "Kolaylıkla anlaşılacağı gibi, iyi bir eğitim ortamında “dur, cıs, yapma...” yaklaşımları olmamalı. Eğiticiler, bunları demeden yanlışın yerine doğruyu koymayı bilmeli. Çocuğun doğuştan getirdiği özellikleri fark etme ve geliştirme becerileriyle donanmış olmalı. Eğitim ortamı uygun donanım ve fırsatları sağlıyor olmalı. Ve en önemlisi sıcak, içtenlikli, güven veren, işbirliğine yatkın bir sosyal atmosferi olmalı.",
+                            "Böyle ideal özellikleri sıraladıkça aklınıza bir soru gelebilir: Böyle bir okul var mı? Neden olmasın? En azından buna yakın özellikleri olan... Sadece zaman ve enerji ayırıp aramalı. İyi eğitimin çocuklarımız için en değerli yatırım olduğunu düşünürsek, aramaya değer.",
+                            "Doğru zamanlarda, doğru yerlerde, çocuklarınızla birlikte, güzel bir hayat sizin olsun."
+                        ]
+                    }
+                ],
+                "author": {
+                    "name": "Talip Çabuk",
+                    "role": "Uzman Psikolog"
+                }
+            }
         }
     },
     "counsel": {
